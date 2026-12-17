@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ترب‌حساب</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1d2430; --muted: #667085; --line: #e4e7ec;
+    --accent: #d3333e; --accent-soft: #fdeeee;  /* Torob red */
+    --good: #0f7a3d; --good-soft: #e5f5ec; --bad: #b42318; --bad-soft: #fdecea;
+    --warn: #8a5300; --warn-soft: #fff4e0; --info: #2357c6; --info-soft: #eaf0fd;
+    --ai: #5b3cc4; --ai-soft: #f4f0fe;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Vazirmatn, Tahoma, sans-serif; background: var(--bg); color: var(--ink); font-size: 15px; line-height: 1.75; }
+  a { color: var(--info); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  b { font-weight: 700; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+  header .wrap { display: flex; align-items: baseline; gap: 16px; padding-top: 18px; padding-bottom: 16px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 24px; font-weight: 800; }
+  h1 span { color: var(--accent); }
+  .tagline { color: var(--muted); font-size: 15px; }
+  .snapshot { margin-inline-start: auto; color: var(--muted); font-size: 13px; }
+
+  .layout { display: grid; gap: 20px; padding-top: 16px; padding-bottom: 40px; }
+  .tagline details.what { display: inline-block; margin-inline-start: 10px; position: relative; }
+  .tagline details.what summary { cursor: pointer; color: var(--info); font-size: 13.5px; list-style: none; }
+  .tagline details.what summary::-webkit-details-marker { display: none; }
+  .tagline details.what p { position: absolute; z-index: 20; inset-inline-start: 0; top: 30px; width: min(440px, 86vw); margin: 0; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 13.5px; box-shadow: 0 8px 24px rgba(16,24,40,.12); }
+
+  /* settings: a header button opens a modal */
+  .hbtn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 14px; font-weight: 600; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 10px; padding: 6px 12px; cursor: pointer; }
+  .hbtn:hover { border-color: var(--accent); color: var(--accent); }
+  .hbtn svg { width: 18px; height: 18px; }
+  .hbtn .dot { min-width: 18px; height: 18px; border-radius: 9px; background: var(--accent); color: #fff; font-size: 11px; display: inline-grid; place-items: center; padding: 0 5px; }
+  .hbtn .dot:empty { display: none; }
+  dialog.dlg { border: 0; border-radius: 18px; padding: 0; width: min(520px, 94vw); color: var(--ink); box-shadow: 0 24px 64px rgba(16,24,40,.25); }
+  dialog.dlg::backdrop { background: rgba(16,24,40,.45); }
+  .dlg-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+  .dlg-head h2 { margin: 0; }
+  .dlg-x { border: 0; background: #f2f4f7; width: 32px; height: 32px; border-radius: 50%; font-size: 18px; cursor: pointer; color: var(--muted); }
+  .dlg-body { padding: 16px 20px; display: grid; gap: 18px; }
+  .dlg-body h3 { margin: 0 0 2px; font-size: 15px; }
+  .dlg-body .sub { margin: 0 0 10px; }
+  .dlg-foot { padding: 12px 20px 18px; display: flex; gap: 8px; justify-content: flex-start; }
+  .dlg-foot .btn { padding: 9px 22px; }
+  .fields { display: grid; gap: 10px; }
+  .fld { display: grid; grid-template-columns: 1fr 170px; align-items: center; gap: 10px; font-size: 14px; }
+  .fld .inp { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 0 10px; background: #fff; }
+  .fld .inp:focus-within { border-color: var(--accent); }
+  .fld input { border: 0; outline: 0; font: inherit; font-size: 15px; color: var(--ink); padding: 8px 0; width: 100%; background: transparent; }
+  .fld em { font-style: normal; font-size: 12px; color: var(--muted); }
+  .rate-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+  .rate-row input[type=range] { flex: 1 1 160px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  h2 { margin: 0 0 4px; font-size: 17px; }
+  h3 { margin: 0 0 4px; font-size: 16px; }
+  .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 12px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; }
+
+  .rate-value { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+  .rate-value b { font-size: 18px; font-weight: 800; }
+  .rate-value small { color: var(--muted); }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 13px; cursor: pointer; color: var(--ink); }
+  .chip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+  .rate-hint { color: var(--muted); font-size: 12px; min-height: 18px; margin-top: 2px; }
+
+  .toggle { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
+
+  main { display: grid; gap: 20px; min-width: 0; }
+  #detail { scroll-margin-top: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: right; font-weight: 600; color: var(--muted); font-size: 12.5px; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+  td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  td.num, th.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+  .good { color: var(--good); font-weight: 600; }
+  .bad { color: var(--bad); font-weight: 600; }
+
+  .ptitle { margin-bottom: 14px; display: flex; gap: 16px; align-items: center; }
+  .ptitle img { width: 96px; height: 96px; object-fit: contain; flex: none; border-radius: 12px; border: 1px solid var(--line); background: #fff; padding: 6px; }
+  .ptitle h2 { font-size: 20px; }
+  .verdict { border-radius: var(--radius); padding: 16px 18px; border: 1px solid; }
+  .verdict { background: #fff; border-color: #f3c4c7; }
+  .verdict h3 { font-size: 18px; margin-bottom: 6px; }
+  .verdict p { margin: 2px 0; }
+  .explain { margin-top: 8px; font-size: 14px; }
+  .explain:has(p) { border: 1px dashed #cdbff5; border-radius: 12px; padding: 10px 14px; background: #fbf9ff; }
+  .linkbtn { border: 0; background: none; padding: 0; font: inherit; font-size: 13.5px; color: var(--ai); cursor: pointer; }
+  .explain p { margin: 6px 0 0; }
+  .section { margin-top: 26px; }
+  .section > .sub { margin-bottom: 8px; }
+
+  .rank { width: 30px; height: 30px; border-radius: 50%; background: #eef0f3; display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+  .labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .lab { font-size: 12.5px; border-radius: 6px; padding: 1px 8px; background: #f2f4f7; color: #475467; }
+  .lab.good { background: var(--good-soft); color: var(--good); font-weight: 400; }
+  .lab.bad { background: var(--bad-soft); color: var(--bad); font-weight: 400; }
+  .lab.warn { background: var(--warn-soft); color: var(--warn); }
+  details.sched { margin-top: 6px; font-size: 13px; }
+  details.sched summary { cursor: pointer; color: var(--info); }
+  details.sched table { margin-top: 6px; max-width: 440px; }
+  details.sched td { padding: 4px 8px; }
+
+  /* logos and method chips */
+  .logo { width: 22px; height: 22px; border-radius: 6px; flex: none; display: inline-grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: #fff; vertical-align: middle; }
+  .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .logo.mono { color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: -.3px; border: 0; }
+  .logo.cash { background: #eef0f3; border: 0; color: #475467; }
+  .logo.lg { width: 44px; height: 44px; border-radius: 12px; font-size: 13px; }
+  .logo.md { width: 32px; height: 32px; border-radius: 9px; font-size: 11px; }
+  .mchip { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 13px; white-space: nowrap; vertical-align: middle; }
+  .mchip .k { font-size: 11px; font-weight: 600; border-radius: 5px; padding: 0 6px; }
+  .k-bnpl { background: var(--info-soft); color: var(--info); }
+  .k-loan { background: var(--warn-soft); color: var(--warn); }
+
+
+  /* verdict hero */
+  .hero { display: grid; grid-template-columns: auto 1fr auto auto; gap: 18px; align-items: center; }
+  .hero .hinfo { min-width: 0; }
+  .hero .math { font-size: 14px; color: #475467; margin-top: 4px; }
+  .hero .math b { color: var(--ink); }
+  .hprice { text-align: left; white-space: nowrap; display: grid; }
+  .hprice b { font-size: 26px; font-weight: 800; color: var(--good); line-height: 1.25; }
+  .hprice span { font-size: 12.5px; color: var(--muted); }
+  .btn.buy.hbuy { height: 46px; padding: 0 28px; font-size: 15px; }
+  .hwhy { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid #f3e1e2; font-size: 13px; color: var(--muted); }
+  .divider { border: 0; border-top: 1px solid var(--line); margin: 28px 0 0; }
+  @media (max-width: 760px) { .hero { grid-template-columns: auto 1fr; } .hprice { text-align: right; } .btn.buy.hbuy { grid-column: 1 / -1; } }
+  .hero h3 { margin: 0; font-size: 19px; }
+  .hero .kicker { color: var(--accent); font-size: 12.5px; font-weight: 700; }
+  .verdict .why { margin: 10px 0 0; font-size: 14px; }
+  .verdict .why + p { font-size: 13.5px; color: var(--muted); }
+  .save-pill { display: inline-block; background: var(--good); color: #fff; border-radius: 999px; padding: 1px 10px; font-size: 13px; font-weight: 700; }
+
+
+
+  /* phone picker */
+  .pick form { display: flex; gap: 8px; margin: 8px 0 12px; }
+  .pick input { flex: 1; font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; outline: 0; min-width: 0; }
+  .pick input:focus { border-color: var(--info); }
+  .phones { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+  .phone { display: grid; grid-template-columns: 56px 1fr; gap: 10px; align-items: center; text-align: right; font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 10px 12px; cursor: pointer; color: var(--ink); }
+  .phone:hover { border-color: #98a2b3; }
+  .phone.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; background: var(--accent-soft); }
+  .phone img { width: 56px; height: 56px; object-fit: contain; border-radius: 8px; background: #fff; }
+  .phone .pt { display: grid; gap: 2px; min-width: 0; }
+  .phone .pn { font-weight: 700; font-size: 14px; }
+  .phone .pn small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .phone .pp { font-size: 12.5px; color: var(--good); font-weight: 600; }
+
+  /* method tabs */
+  .tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+  .tab { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; row-gap: 6px; align-items: start; text-align: right; font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 14px; padding: 14px; cursor: pointer; color: var(--ink); transition: border-color .2s, background-color .2s, box-shadow .2s, transform .2s; }
+  .tab:hover { border-color: #98a2b3; transform: translateY(-1px); }
+  .tab:active { transform: scale(.98); }
+  .tab.on { transform: translateY(-2px); }
+  .tab .tp { transition: color .2s; }
+  #storesBox { transition: opacity .15s ease, transform .15s ease; }
+  #storesBox.out { opacity: 0; transform: translateY(6px); }
+  .store.in { animation: rowIn .34s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i) * 35ms); }
+  @keyframes rowIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .store.in { animation: none; } #storesBox, .tab { transition: none; transform: none; } }
+  .tab .logo { grid-row: 1 / 3; align-self: start; }
+  .tab .tn b { font-size: 15px; display: block; line-height: 1.35; }
+  .tab .tn small { font-size: 12px; color: var(--muted); }
+  .tab .tp { grid-column: 2; font-size: 14px; font-weight: 700; color: var(--good); }
+  .tab.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; background: var(--accent-soft); }
+
+  /* stores of one method: one clean row each, buy button at the end */
+  .stores { margin-top: 14px; display: grid; gap: 8px; }
+  .store, .store-head { display: grid; grid-template-columns: 28px minmax(0, 1fr) 110px 230px 120px 84px; gap: 16px; align-items: center; }
+  .store .shop-price { font-size: 15px; font-weight: 600; white-space: nowrap; }
+  .store-head { padding: 0 16px; font-size: 12px; color: var(--muted); }
+  .store-head span:first-child { grid-column: 1 / 3; }
+  .store-head span:last-child { grid-column: 5; text-align: left; }
+  .store { border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: 12px 16px; transition: box-shadow .15s, border-color .15s; }
+  .store:hover { border-color: #cfd4dc; box-shadow: 0 4px 14px rgba(16,24,40,.06); }
+  .store.first { border-color: var(--good); box-shadow: 0 0 0 1px var(--good) inset; }
+  .store .rank { width: 28px; height: 28px; font-size: 13px; }
+  .store.first .rank { background: var(--good); color: #fff; }
+  .si h4 { margin: 0; font-size: 16px; font-weight: 800; }
+  .si .tag { font-size: 11.5px; font-weight: 700; color: var(--good); background: var(--good-soft); border-radius: 999px; padding: 1px 8px; vertical-align: middle; }
+  .si .meta { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .store .terms { font-size: 13.5px; white-space: nowrap; }
+  .loan-line { margin: 12px 0 0; }
+  .store .sp { text-align: left; white-space: nowrap; }
+  .store .sp b { display: block; font-size: 18px; font-weight: 800; line-height: 1.3; }
+  .store.first .sp b { color: var(--good); }
+  .store .sp small { font-size: 12px; color: var(--bad); }
+  .btn.buy { display: inline-grid; place-items: center; height: 38px; padding: 0 14px; font-size: 14px; text-decoration: none; }
+  .btn.buy:hover { filter: brightness(.94); text-decoration: none; }
+  @media (max-width: 760px) {
+    .store-head { display: none; }
+    .store { grid-template-columns: 28px 1fr auto; row-gap: 6px; }
+    .store .shop-price { grid-column: 2; grid-row: 2; font-size: 13px; }
+    .store .shop-price::before { content: 'قیمت فروشگاه: '; color: var(--muted); font-weight: 400; }
+    .store .terms { grid-column: 2 / 4; grid-row: 3; }
+    .store .sp { grid-column: 3; grid-row: 1; }
+    .btn.buy { grid-column: 2 / 4; }
+  }
+
+  .note { background: var(--warn-soft); color: #5c3b00; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; margin-top: 8px; }
+  .empty { color: var(--muted); padding: 20px 0; text-align: center; }
+  .sources { font-size: 13.5px; color: var(--muted); }
+  .sources summary { cursor: pointer; color: var(--ink); }
+  .sources ul { margin: 6px 0 0; padding-inline-start: 18px; }
+  .sources li { margin-bottom: 6px; }
+  .loading { opacity: .55; transition: opacity .15s; }
+
+  .btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 0 18px; background: var(--accent); color: #fff; cursor: pointer; }
+  .btn.soft { background: var(--ai-soft); color: var(--ai); padding: 6px 14px; font-size: 13.5px; }
+  .btn.plain { background: #eef0f3; color: var(--ink); padding: 6px 14px; font-size: 13.5px; font-weight: 600; margin-top: 10px; }
+  .btn:disabled { opacity: .6; cursor: default; }
+  .hint-line { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+  .ask-out .err { background: var(--accent-soft); color: #8a1f27; border-radius: 10px; padding: 8px 12px; }
+  .phone .from-link { font-size: 11px; color: var(--accent); font-weight: 700; }
+  .ask-out { margin-top: 10px; font-size: 14px; display: grid; gap: 6px; }
+  .ask-out .q { background: var(--warn-soft); color: #5c3b00; border-radius: 10px; padding: 8px 12px; }
+  .src { font-size: 11.5px; border-radius: 6px; padding: 1px 7px; background: #f2f4f7; color: #475467; white-space: nowrap; }
+  .src.ai { background: var(--ai-soft); color: var(--ai); }
+  .tc { width: 1.25em; height: 1.25em; vertical-align: -0.28em; margin-inline-end: 4px; image-rendering: pixelated; }
+  .btn .tc { background: #fff; border-radius: 50%; padding: 3px; width: 1.6em; height: 1.6em; vertical-align: -0.5em; margin-inline-end: 6px; }
+  .filter-note { font-size: 13.5px; color: var(--muted); margin: -4px 0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>ترب<span>‌حساب</span></h1>
+    <div class="tagline">
+      <details class="what"><summary>چطور حساب می‌کنیم؟</summary>
+        <p>وقتی قسطی می‌خری، بخشی از پول را ماه‌های بعد می‌دهی. تا آن موقع پول کم‌ارزش‌تر شده، پس آن قسط‌ها امروز کمتر می‌ارزند. «در عمل می‌پردازی» جمع همه‌ی پرداخت‌هایت است به پول امروز. با آن می‌شود نقدی، قسطی و وام را منصفانه کنار هم گذاشت.</p></details></div>
+    <div class="snapshot" id="snapshot"></div>
+    <button class="hbtn" id="settingsBtn" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      تنظیمات <span class="dot" id="setBadge"></span></button>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <dialog class="dlg" id="settingsDlg">
+    <div class="dlg-head"><h2>تنظیمات</h2><button class="dlg-x" id="settingsClose" type="button" aria-label="بستن">×</button></div>
+    <div class="dlg-body">
+      <section>
+        <h3>شرایط تو</h3>
+        <p class="sub">روش‌هایی که با این شرایط جور نباشند نشان داده نمی‌شوند. خالی یعنی مهم نیست.</p>
+        <div class="fields">
+          <label class="fld"><span>حداکثر قسطی که هر ماه می‌توانی بدهی</span><span class="inp"><input id="maxMonthly" inputmode="decimal" placeholder="مهم نیست"><em>میلیون</em></span></label>
+          <label class="fld"><span>پول نقدی که امروز داری</span><span class="inp"><input id="cash" inputmode="decimal" placeholder="مهم نیست"><em>میلیون</em></span></label>
+          <label class="fld"><span>سقف وام یا اعتباری که می‌گیری</span><span class="inp"><input id="creditCap" inputmode="decimal" placeholder="مهم نیست"><em>میلیون</em></span></label>
+          <label class="toggle"><input type="checkbox" id="showLoans" checked> وام‌ها را هم حساب کن</label>
+        </div>
+      </section>
+      <section>
+        <h3>پولت کجا می‌ماند؟</h3>
+        <p class="sub">قسطی که ماه بعد می‌دهی، امروز کمتر می‌ارزد، چون پول ارزشش را از دست می‌دهد. چقدر؟ بستگی دارد پولت را کجا نگه می‌داری.</p>
+        <div class="chips" id="presets"></div>
+        <div class="rate-row">
+          <input type="range" id="rate" min="0" max="6" step="0.1" value="4.7" aria-label="درصد کاهش ارزش پول در ماه">
+          <div class="rate-value"><b id="rateOut"></b><small id="rateYear"></small></div>
+        </div>
+        <div class="rate-hint" id="rateHint"></div>
+      </section>
+    </div>
+    <div class="dlg-foot"><button class="btn" id="settingsDone" type="button">نمایش نتیجه</button></div>
+  </dialog>
+
+  <main>
+    <section class="panel pick">
+      <h2>کدام گوشی را می‌خواهی؟</h2>
+      <form id="askForm"><input id="askText" autocomplete="off" placeholder="اسمش را بنویس، یا لینک صفحه‌اش در ترب را اینجا بگذار؛ مثلاً: سامسونگ ۲۵۶ گیگ، ماهی حداکثر ۱۰ میلیون قسط"><button class="btn" id="askBtn"><img class="tc" src="/logos/torob-chat.webp" alt="">پیدا کن</button></form>
+      <div class="hint-line">گوشی‌ات این پایین نیست؟ لینکش را از ترب کپی کن و بالا بگذار تا همین حالا قیمت‌هایش را بگیریم.</div>
+      <div class="ask-out" id="askOut"></div>
+      <div class="filter-note" id="filterNote"></div>
+      <div class="phones" id="phones"></div>
+    </section>
+
+    <section class="panel" id="detail"><div class="empty">یک گوشی را از بالا انتخاب کن</div></section>
+
+    <details class="panel sources"><summary><b>این عددها از کجا آمده؟</b></summary><div id="sources"></div></details>
+  </main>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const fa = (n, d = 1) => Number(n).toLocaleString('fa-IR', { maximumFractionDigits: d, minimumFractionDigits: 0 });
+const mil = (t, d = 1) => `${fa(t / 1e6, d)} میلیون`;
+const pct = (x, d = 1) => `${fa(Math.abs(x) * 100, d)}٪`;
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const faDigits = (s) => String(s).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]).replace(/(?<=[۰-۹])\.(?=[۰-۹])/g, '٫');
+const toLatin = (s) => s.replace(/[۰-۹]/g, (d) => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٫,]/g, '.');
+
+// the AI layer's face on the page (Torob's own chat mascot); the model behind it comes from GapGPT (or Claude), see qeymat/ai.py
+const TC = '<img class="tc" src="/logos/torob-chat.webp" alt="">';
+
+let META = null, selected = null, timer = null, shown = 10, filterIds = null, autoExplain = false;
+
+// ---------- wording helpers: one place for how each method and number is said
+
+// Logos come from Torob's own offer data (saved under /logos). SnappPay's file on Torob is
+// white-on-transparent, so its icon comes from snapppay.ir; Azkivam has none and gets a lettered tile.
+const LOGOS = { torobpay: '/logos/torobpay.png', digipay: '/logos/digipay.png', technolife: '/logos/technolife.png',
+                snapppay: '/logos/snapppay.png' };
+const MONO = { azkivam: ['ازکی', '#1f6feb'] };  // short text fits the 22px tile
+const CASH_ICON = '<svg viewBox="0 0 24 24" width="62%" height="62%" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg>';
+function logo(p, size = '') {
+  const key = String(p.id || '').split('_')[0];
+  if (p.kind === 'cash') return `<span class="logo cash ${size}" title="نقدی">${CASH_ICON}</span>`;
+  if (LOGOS[key]) return `<span class="logo ${size}" title="${esc(p.provider)}"><img src="${LOGOS[key]}" alt="${esc(p.provider)}"></span>`;
+  const [txt, bg] = MONO[key] || [String(p.provider).slice(0, 4), '#475467'];
+  return `<span class="logo mono ${size}" style="background:${bg}" title="${esc(p.provider)}">${esc(txt)}</span>`;
+}
+function methodShort(p) {
+  if (p.kind === 'cash') return 'نقدی';
+  return p.kind === 'loan' ? `${fa(p.n, 0)} قسط، وام` : '۴ قسط';
+}
+function chips(e, cheapestCash) {
+  const out = [];
+  const p = e.plan;
+  if (p.kind !== 'cash') {
+    const d = cheapestCash - e.real_price;
+    out.push(Math.abs(d) < 50000
+      ? `<span class="lab">تقریباً هم‌قیمت خرید نقدی</span>`
+      : d > 0
+      ? `<span class="lab good">${mil(cheapestCash - e.real_price)} ارزان‌تر از خرید نقدی درمی‌آید</span>`
+      : `<span class="lab bad">${mil(e.real_price - cheapestCash)} گران‌تر از خرید نقدی درمی‌آید</span>`);
+    if (e.hidden_fee_pct > 0.005) out.push(`<span class="lab bad">این فروشنده ${pct(e.hidden_fee_pct)} گران‌تر از ارزان‌ترین فروشنده است</span>`);
+  }
+  if (p.kind === 'loan') {
+    if (p.guarantee) out.push(`<span class="lab warn">${esc(p.guarantee)} لازم است</span>`);
+    out.push('<span class="lab warn">اعتبارسنجی لازم است</span>');
+    if (!p.verified) out.push('<span class="lab warn">شرایط را سایت وام‌دهنده تأیید نکرده</span>');
+  }
+  return out.length ? `<div class="labels">${out.join('')}</div>` : '';
+}
+
+function params() {
+  const q = new URLSearchParams({ rate: (Number($('rate').value) / 100).toFixed(4) });
+  for (const [id, key] of [['maxMonthly', 'max_monthly'], ['creditCap', 'credit_cap'], ['cash', 'cash']]) {
+    const v = toLatin($(id).value.trim());
+    if (v && !isNaN(Number(v))) q.set(key, v);
+  }
+  return q;
+}
+
+function renderRate() {
+  const r = Number($('rate').value) / 100;
+  $('rateOut').textContent = `${fa(r * 100)}٪ در ماه`;
+  $('rateYear').textContent = `حدود ${fa((Math.pow(1 + r, 12) - 1) * 100, 0)}٪ در سال`;
+  let hint = 'عدد دلخواه';
+  document.querySelectorAll('#presets .chip').forEach((c) => {
+    const on = Math.abs(Number(c.dataset.rate) - r) < 0.0006;
+    c.classList.toggle('on', on);
+    if (on) hint = c.dataset.hint;
+  });
+  $('rateHint').textContent = hint;
+}
+
+// ---------- step 1: pick a phone
+
+let PHONES = [];  // overview rows: best way to buy each phone under the current limits
+
+async function loadPhones() {
+  PHONES = await (await fetch('/api/overview?' + params())).json();
+  renderPhones();
+}
+function phoneName(p) {
+  const spec = [p.storage_gb ? `${fa(p.storage_gb, 0)} گیگ` : '', p.ram_gb ? 'رم ' + fa(p.ram_gb, 0) : '', p.variant_note ? esc(p.variant_note) : ''].filter(Boolean).join('، ');
+  return `<bdi>${esc([p.brand, p.model].filter(Boolean).join(' '))}</bdi>${spec ? ` <small>${spec}</small>` : ''}`;
+}
+const imgOf = (id) => (META.products.find((p) => p.product_id === id) || {}).image || '';
+function renderPhones() {
+  const byId = Object.fromEntries(META.products.map((p) => [p.product_id, p]));
+  let rows = PHONES;
+  if (filterIds && filterIds.length) rows = rows.filter((r) => filterIds.includes(r.product_id));
+  $('filterNote').innerHTML = filterIds && filterIds.length
+    ? `${fa(rows.length, 0)} گوشی با درخواستت جور است. <a href="#" id="clearFilter">همه را نشان بده</a>` : '';
+  const cf = $('clearFilter');
+  if (cf) cf.onclick = (ev) => { ev.preventDefault(); filterIds = null; renderPhones(); };
+  $('phones').innerHTML = rows.map((r) => {
+    const p = byId[r.product_id];
+    const price = r.best ? `از ${mil(r.best.real_price)}` : 'با شرایط تو نمی‌شود';
+    return `<button class="phone ${r.product_id === selected ? 'on' : ''}" data-id="${r.product_id}">
+      <img src="${esc(p.image || '')}" alt="" loading="lazy" referrerpolicy="no-referrer">
+      <span class="pt">${p.imported ? '<span class="from-link">از لینک تو</span>' : ''}<span class="pn">${phoneName(p)}</span><span class="pp">${price}</span></span></button>`;
+  }).join('');
+  document.querySelectorAll('#phones .phone').forEach((b) => b.onclick = () => select(b.dataset.id));
+}
+
+// ---------- step 2: the cheapest way, then stores for any method
+
+function noInstReason() {
+  const lim = [];
+  if ($('maxMonthly').value.trim()) lim.push('سقف قسط ماهانه‌ای که گفتی');
+  if ($('cash').value.trim()) lim.push('پولی که امروز داری');
+  if ($('creditCap').value.trim()) lim.push('سقف اعتبارت');
+  return lim.length ? `خرید قسطی با ${lim.join(' و ')} جور درنمی‌آید.`
+    : 'قسطی خریدن اینجا به‌صرفه نیست، چون فروشنده‌های قسطی گوشی را گران‌تر می‌فروشند.';
+}
+// The answer in one row: what you pay (and its sum), what it really costs, and the buy button.
+function hero(b, d) {
+  const cash = d.methods.find((m) => m.plan.kind === 'cash');
+  const save = cash ? cash.real_price - b.real_price : 0;
+  const isCash = b.plan.kind === 'cash';
+  const math = isCash ? `یک‌جا ${mil(b.cash_price)}`
+    : `امروز ${fa(b.upfront_today / 1e6)} + ${fa(b.plan.n, 0)} قسط ${fa(b.installment / 1e6)} = <b>${mil(b.nominal_total)}</b>`;
+  const why = isCash ? noInstReason()
+    : `چرا کمتر از ${mil(b.nominal_total)}؟ چون قسط‌ها را ماه‌های بعد می‌دهی و تا آن موقع پول کم‌ارزش‌تر شده. <button class="linkbtn" id="explainBtn">${TC}از ترب چت بپرس</button>`;
+  return `<div class="verdict">
+    <div class="hero">${logo(b.plan, 'lg')}
+      <div class="hinfo">
+        <div class="kicker">ارزان‌ترین راه خرید این گوشی</div>
+        <h3>${isCash ? 'نقدی' : `قسطی با ${esc(b.plan.provider)}`}، از فروشگاه «${esc(b.seller)}»</h3>
+        <div class="math">${math}</div>
+      </div>
+      <div class="hprice"><b>${mil(b.real_price)}</b><span>${save >= 50000 ? `در عمل ${mil(save)} کمتر از خرید نقدی می‌پردازی` : 'در عمل می‌پردازی'}</span></div>
+      <a class="btn buy hbuy" href="${shopUrl(b)}" target="_blank" rel="noopener">خرید</a>
+    </div>
+    <p class="hwhy">${why}</p>
+    <div class="explain" id="explain"></div>
+  </div>`;
+}
+function methodTabs(d, current) {
+  const showLoans = $('showLoans').checked;
+  const ms = d.methods.filter((m) => showLoans || m.plan.kind !== 'loan');
+  return `<div class="tabs" role="tablist">${ms.map((m) => `<button class="tab ${m.plan.id === current ? 'on' : ''}" role="tab" data-m="${m.plan.id}">
+      ${logo(m.plan, 'md')}<span class="tn"><b>${m.plan.kind === 'cash' ? 'نقدی' : esc(m.plan.provider)}</b><small>${m.plan.kind === 'cash' ? 'یک‌جا' : methodShort(m.plan)}</small></span>
+      <span class="tp">از ${mil(m.real_price)}</span></button>`).join('')}</div>`;
+}
+// Torob's own "buy" redirect for an offer (prk = offer_id); it lands on the shop's page.
+const shopUrl = (e) => `https://api.torob.com/v4/product-page/redirect/?source=next_desktop&prk=${encodeURIComponent(e.offer_id)}&btn=buy`;
+function storeRow(e, i, best, anim = -1) {
+  const gap = e.real_price - best;
+  const meta = [e.score_text ? faDigits(e.score_text) : '', e.city || '', e.warranty ? faDigits(e.warranty) : ''].filter(Boolean).map(esc).join(' · ');
+  const terms = e.plan.kind === 'cash' ? 'یک‌جا'
+    : `${e.upfront_today ? `امروز ${fa(e.upfront_today / 1e6)} + ` : ''}${fa(e.plan.n, 0)} قسط ${mil(e.installment)}`;
+  return `<article class="store ${i === 0 ? 'first' : ''} ${anim >= 0 ? 'in' : ''}" ${anim >= 0 ? `style="--i:${Math.min(anim, 12)}"` : ''}>
+    <div class="rank">${fa(i + 1, 0)}</div>
+    <div class="si"><h4>${esc(e.seller)}${i === 0 ? ' <span class="tag">ارزان‌ترین</span>' : ''}</h4><div class="meta" title="${meta}">${meta}</div></div>
+    <div class="shop-price">${mil(e.cash_price)}</div>
+    <div class="terms">${terms}</div>
+    <div class="sp"><b>${mil(e.real_price)}</b>${gap >= 50000 ? `<small>${mil(gap)} بیشتر</small>` : ''}</div>
+    <a class="btn buy" href="${shopUrl(e)}" target="_blank" rel="noopener">خرید</a>
+  </article>`;
+}
+
+let CHEAPEST = 0, METHOD = null, DETAIL = null;
+
+// Stores of the chosen method. Rows from index `animFrom` on slide in one after another.
+function storesHtml(animFrom) {
+  const d = DETAIL;
+  const bm = d.by_method[METHOD] || { total: 0, offers: [] };
+  const top = bm.offers.length ? bm.offers[0].real_price : 0;
+  const pl = d.methods.find((m) => m.plan.id === METHOD).plan;
+  return `${pl.kind === 'loan' ? `<p class="muted small loan-line">همه‌ی این‌ها ${esc(pl.guarantee)} و اعتبارسنجی می‌خواهند. هزینه‌ی «طرح اعتباری»${pl.fee_estimated ? ' (تخمینی)' : ''} در عدد هر فروشگاه حساب شده.</p>` : ''}
+    <div class="stores"><div class="store-head"><span>فروشگاه</span><span>قیمت فروشگاه</span><span>پرداخت</span><span>در عمل می‌پردازی</span></div>
+    ${bm.offers.map((e, i) => storeRow(e, i, top, i >= animFrom ? i - animFrom : -1)).join('')}</div>
+    ${bm.total > bm.offers.length ? `<button class="btn plain" id="more">${fa(Math.min(10, bm.total - bm.offers.length), 0)} فروشگاه دیگر</button>` : ''}`;
+}
+function bindStores() {
+  const more = $('more');
+  if (more) more.onclick = async () => {
+    more.disabled = true;
+    const before = (DETAIL.by_method[METHOD] || { offers: [] }).offers.length;
+    shown += 10;
+    DETAIL = await fetchDetail();
+    $('storesBox').innerHTML = storesHtml(before);  // only the new rows animate
+    bindStores();
+  };
+}
+// Switch method without reloading: fade the list out, then bring the new rows in.
+function switchMethod(id) {
+  if (id === METHOD) return;
+  METHOD = id;
+  document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('on', b.dataset.m === id));
+  const box = $('storesBox');
+  box.style.minHeight = box.offsetHeight + 'px';  // keep the page from jumping while it swaps
+  box.classList.add('out');
+  setTimeout(() => {
+    box.innerHTML = storesHtml(0);
+    box.classList.remove('out');
+    bindStores();
+    setTimeout(() => { box.style.minHeight = ''; }, 400);
+  }, 150);
+}
+async function fetchDetail() {
+  return (await fetch(`/api/product/${selected}?${params()}&top=${shown}`)).json();
+}
+
+async function loadDetail() {
+  if (!selected) return;
+  const el = $('detail');
+  el.classList.add('loading');
+  const d = await fetchDetail();
+  el.classList.remove('loading');
+  DETAIL = d;
+  const p = d.product;
+  CHEAPEST = d.cheapest_cash;
+  const best = d.methods.find((m) => m.plan.kind !== 'loan');
+  const showLoans = $('showLoans').checked;
+  const avail = d.methods.filter((m) => showLoans || m.plan.kind !== 'loan').map((m) => m.plan.id);
+  if (!METHOD || !avail.includes(METHOD)) METHOD = best ? best.plan.id : avail[0];
+  const head = `<div class="ptitle"><img src="${esc(imgOf(p.product_id))}" alt="${esc(p.model)}" referrerpolicy="no-referrer">
+    <div><h2>${esc(p.torob_title)}</h2>
+    <span class="muted small">${fa(d.offers, 0)} فروشگاه این گوشی را دارند. <a href="${esc(p.source_url)}" target="_blank" rel="noopener">دیدن در ترب</a></span></div></div>`;
+  if (!best) {
+    el.innerHTML = head + '<div class="verdict v-cash"><h3>با شرایطی که گفتی، راهی برای خرید این گوشی نمانده</h3><p>سقف قسط ماهانه یا پول نقدت را بیشتر کن.</p></div>';
+    return;
+  }
+  el.innerHTML = `${head}${hero(best, d)}
+    <hr class="divider">
+    <div class="section"><h3>با روش دیگری می‌خواهی بخری؟</h3>
+      <p class="sub">یک روش را انتخاب کن تا فروشگاه‌هایش را از ارزان به گران ببینی. «از …» یعنی ارزان‌ترین فروشگاهِ آن روش.</p>
+      ${methodTabs(d, METHOD)}
+      <div id="storesBox">${storesHtml(0)}</div>
+    </div>`;
+  const eb = $('explainBtn');
+  if (eb) eb.onclick = loadExplain;  // no explain button on the cash answer
+  if (autoExplain) { autoExplain = false; loadExplain(); }
+  document.querySelectorAll('.tab').forEach((b) => b.onclick = () => switchMethod(b.dataset.m));
+  bindStores();
+}
+
+async function loadExplain() {
+  const box = $('explain');
+  if (!box || !selected) return;
+  box.innerHTML = '<span class="muted">در حال نوشتن توضیح…</span>';
+  const r = await (await fetch(`/api/explain/${selected}?${params()}`)).json();
+  const badge = r.source === 'claude'
+    ? `<span class="src ai">${TC}ترب چت نوشته؛ همه‌ی عددهایش با محاسبه‌ی بالا چک شده</span>`
+    : `<span class="src" title="${esc(r.note || '')}">${r.note && r.note.includes('rejected') ? 'متن ترب چت رد شد چون عددی داشت که حساب نکرده بودیم؛ این متن آماده است' : 'ترب چت در دسترس نیست؛ این متن آماده است'}</span>`;
+  box.innerHTML = `${badge}<p>${esc(r.text)}</p>`;
+}
+
+function select(id) {
+  selected = id;
+  shown = 10;
+  METHOD = null;
+  renderPhones();
+  loadDetail();
+  $('detail').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// ---------- free-text request
+
+const TOROB_LINK = /torob\.com\/p\/[0-9a-f-]{36}/i;
+
+async function importLink(url) {
+  $('askBtn').disabled = true;
+  $('askOut').innerHTML = '<span class="muted">در حال گرفتن قیمت‌های این محصول از ترب…</span>';
+  try {
+    const r = await fetch('/api/import', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url }) });
+    const j = await r.json();
+    if (!r.ok) { $('askOut').innerHTML = `<div class="err">${esc(j.detail || 'نشد. دوباره امتحان کن.')}</div>`; return; }
+    META = await (await fetch('/api/meta')).json();
+    filterIds = null;
+    await loadPhones();
+    const p = META.products.find((x) => x.product_id === j.product_id);
+    $('askOut').innerHTML = `<div class="muted small">${j.fetched ? `قیمت‌های ${fa(p.offers, 0)} فروشگاه همین حالا از ترب گرفته شد.` : 'این گوشی را از قبل داشتیم.'}</div>`;
+    $('askText').value = '';
+    select(j.product_id);
+  } finally { $('askBtn').disabled = false; }
+}
+
+async function ask(ev) {
+  ev.preventDefault();
+  const text = $('askText').value.trim();
+  if (!text) return;
+  if (TOROB_LINK.test(text)) return importLink(text);
+  $('askBtn').disabled = true;
+  $('askOut').innerHTML = '<span class="muted">در حال فهمیدن درخواستت…</span>';
+  try {
+    const r = await (await fetch('/api/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text }) })).json();
+    const n = r.need;
+    const setNum = (id, v) => { $(id).value = v == null ? '' : fa(v, 2); };
+    setNum('maxMonthly', n.max_monthly_million); setNum('creditCap', n.credit_cap_million); setNum('cash', n.cash_million);
+    $('rate').value = (r.rate * 100).toFixed(1); renderRate();
+    if (n.show_loans !== null) $('showLoans').checked = n.show_loans;
+    renderBadge();
+    filterIds = n.product_ids.length ? n.product_ids : null;
+    const parts = [];
+    parts.push(n.product_ids.length ? `${fa(n.product_ids.length, 0)} مدل` : 'همه‌ی مدل‌ها');
+    if (n.max_monthly_million) parts.push(`قسط ماهانه تا ${fa(n.max_monthly_million)} میلیون`);
+    if (n.cash_million) parts.push(`امروز تا ${fa(n.cash_million)} میلیون`);
+    if (n.credit_cap_million) parts.push(`اعتبار تا ${fa(n.credit_cap_million)} میلیون`);
+    parts.push(`پولت: ${esc(META.rate_presets.find((p) => p.id === n.money_place).label)}`);
+    if (n.show_loans === false) parts.push('بدون وام');
+    const src = r.source === 'claude' ? `<span class="src ai">${TC}ترب چت فهمید</span>`
+      : `<span class="src" title="${esc(r.error || '')}">ترب چت در دسترس نیست؛ با قاعده‌های ساده فهمیدیم</span>`;
+    $('askOut').innerHTML = `<div>${src} ${esc(n.understood || '')}</div><div class="muted small">فیلترها: ${parts.join('، ')}. می‌توانی از «تنظیمات» بالای صفحه عوضشان کنی.</div>`
+      + (n.question ? `<div class="q">${esc(n.question)}</div>` : '');
+    await loadPhones();
+    const first = document.querySelector('#phones .phone');
+    if (first) { autoExplain = true; select(first.dataset.id); }
+  } finally { $('askBtn').disabled = false; }
+}
+
+// ---------- sources and behind the scenes
+
+function renderSources() {
+  const plans = META.plans.map((p) => `<li><b>${esc(p.provider)}</b> (${p.kind === 'loan' ? 'وام' : '۴ قسط'})${p.verified ? '' : '، <span class="lab warn">شرایط فقط از برچسب ترب</span>'}${p.fee_estimated ? '، <span class="lab warn">هزینه‌ی طرح اعتباری تخمینی</span>' : ''}،
+      <a href="${esc(p.source_url)}" target="_blank" rel="noopener">منبع</a>، بررسی ${esc(faDigits(p.checked_at))}</li>`).join('');
+  $('sources').innerHTML = `<p>قیمت‌ها از ترب است. همه‌ی عددها را کد حساب می‌کند، نه ترب چت (هوش مصنوعی). شرایط هر روش پرداخت:</p><ul>${plans}</ul>`;
+}
+
+async function renderChecks() {
+  const r = await (await fetch('/api/title-checks')).json();
+  if (!r.checked) return;
+  const rows = r.dropped.map((d) => `<li><span class="lab bad">${d.status === 'used' ? 'کارکرده' : 'گوشی دیگری است'}</span> ${esc(faDigits(d.raw_title))} <span class="muted">— ${esc(faDigits(d.reason))}${d.by === 'claude' ? ' (ترب چت)' : ''}</span></li>`).join('');
+  $('sources').insertAdjacentHTML('beforeend', `<h2 style="margin-top:16px">پشت صحنه: آیا این همان گوشی است؟</h2>
+    <p>عنوان ${fa(r.checked, 0)} پیشنهاد را چک کردیم: حافظه و رم با قاعده، و عنوان‌های مبهم با ترب چت. این‌ها در ترب زیر گوشی اشتباهی آمده بودند و کنار گذاشته شدند:</p><ul>${rows || '<li>هیچ</li>'}</ul>`);
+}
+
+// How many settings differ from the defaults, shown on the header button.
+function renderBadge() {
+  let n = ['maxMonthly', 'cash', 'creditCap'].filter((id) => $(id).value.trim()).length;
+  if (!$('showLoans').checked) n++;
+  if (Math.abs(Number($('rate').value) - 4.7) > 0.05) n++;
+  $('setBadge').textContent = n ? fa(n, 0) : '';
+}
+function refresh() {
+  renderBadge();
+  clearTimeout(timer);
+  timer = setTimeout(() => { loadPhones(); loadDetail(); }, 120);
+}
+
+async function init() {
+  META = await (await fetch('/api/meta')).json();
+  $('snapshot').textContent = META.fetched_at ? `قیمت‌های ترب، ${new Date(META.fetched_at.slice(0, 19)).toLocaleDateString('fa-IR')}` : '';
+  $('presets').innerHTML = META.rate_presets.map((r) => `<button class="chip" data-rate="${r.rate}" data-hint="${esc(r.hint)}">${esc(r.label)} ${fa(r.rate * 100)}٪</button>`).join('');
+  document.querySelectorAll('#presets .chip').forEach((c) => c.onclick = () => { $('rate').value = (Number(c.dataset.rate) * 100).toFixed(1); renderRate(); refresh(); });
+  $('rate').oninput = () => { renderRate(); refresh(); };
+  ['maxMonthly', 'creditCap', 'cash'].forEach((id) => $(id).oninput = refresh);
+  $('showLoans').onchange = refresh;
+  $('askForm').onsubmit = ask;
+  $('askText').addEventListener('paste', (ev) => {  // a pasted Torob link needs no extra click
+    const t = (ev.clipboardData || window.clipboardData).getData('text').trim();
+    if (TOROB_LINK.test(t)) { ev.preventDefault(); $('askText').value = t; importLink(t); }
+  });
+  const dlg = $('settingsDlg');
+  $('settingsBtn').onclick = () => dlg.showModal();
+  $('settingsClose').onclick = $('settingsDone').onclick = () => dlg.close();
+  dlg.onclick = (ev) => { if (ev.target === dlg) dlg.close(); };  // click on the backdrop
+  renderRate();
+  renderSources();
+  renderChecks();
+  await loadPhones();
+  const first = document.querySelector('#phones .phone');
+  if (first) { selected = first.dataset.id; renderPhones(); loadDetail(); }
+  const q = new URLSearchParams(location.hash.slice(1)).get('q');  // demo links: /#q=...
+  if (q) { $('askText').value = q; ask(new Event('submit')); }
+}
+init();
+</script>
+</body>
+</html>

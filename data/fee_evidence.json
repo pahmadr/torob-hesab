@@ -1,0 +1,53 @@
+[
+  {
+    "provider": "دیجی‌پی",
+    "tier": "برلیان",
+    "loan": 70000000,
+    "n_installments": 12,
+    "fee": 10150000,
+    "fee_pct": 0.145,
+    "fee_modes": "not stated",
+    "source": "https://www.mydigipay.com/credit/c-credit/ (worked example, amounts in rial on the page)",
+    "checked_at": "2026-12-17"
+  },
+  {
+    "provider": "اسنپ‌پی",
+    "tier": "آمیتیست ۱",
+    "loan": 200000000,
+    "n_installments": 12,
+    "fee": 28000000,
+    "fee_pct": 0.14,
+    "fee_modes": "«کسر از اعتبار بانکی» (deducted from the loan after payout) or «پرداخت نقدی» (paid online before payout); a third option was cut off",
+    "source": "app.snapppay.ir screenshots from the user, 2026-12-17: «اعتبار بانکی» 200,000,000 تومان، ۱۲ ماهه، «اشتراک مورد نیاز: اشتراک آمیتیست ۱»، «مبلغ هر قسط ۱۸,۸۱۵,۲۰۰ تومان»، «سود سالانه ٪۲۳»، «مجموع بازپرداخت ۲۲۵,۷۸۲,۴۰۰ تومان» (excludes the subscription); subscription card: «اشتراک آمیتیست ۱ — ۱۸ ماهه — ۲۸,۰۰۰,۰۰۰ تومان»",
+    "checked_at": "2026-12-17",
+    "subscription_validity_months": 18,
+    "annual_interest": 0.23,
+    "installment": 18815200,
+    "total_repayment": 225782400,
+    "loan_range": "70–400 میلیون تومان",
+    "terms_offered": [
+      12,
+      18,
+      24
+    ],
+    "guarantee": "چک صیادی یا سفته الکترونیک",
+    "lender": "بانک ملت"
+  },
+  {
+    "provider": "اسنپ‌پی",
+    "tier": "اوپال ۳",
+    "loan": 200000000,
+    "n_installments": 24,
+    "fee": 48000000,
+    "fee_pct": 0.24,
+    "subscription_validity_months": 18,
+    "annual_interest": 0.23,
+    "installment": 10474600,
+    "total_repayment": 251390400,
+    "guarantee": "چک صیادی",
+    "lender": "بانک ملت",
+    "fee_modes": "«کسر از اعتبار بانکی» or «پرداخت نقدی»",
+    "source": "app.snapppay.ir screenshots from the user, 2026-12-17: 200,000,000 تومان، ۲۴ ماهه، «اشتراک مورد نیاز: اشتراک اوپال ۳»، «مبلغ هر قسط ۱۰,۴۷۴,۶۰۰ تومان»، «سود سالانه ٪۲۳»، «مجموع بازپرداخت ۲۵۱,۳۹۰,۴۰۰ تومان»؛ subscription card «اشتراک اوپال ۳ — ۱۸ ماهه — ۴۸,۰۰۰,۰۰۰ تومان». Same loan for 12 months needs «آمیتیست ۱» (28M): the fee grows with the term.",
+    "checked_at": "2026-12-17"
+  }
+]

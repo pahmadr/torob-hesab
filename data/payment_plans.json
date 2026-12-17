@@ -1,0 +1,111 @@
+[
+  {
+    "plan_id": "torobpay_4",
+    "provider": "ترب‌پی",
+    "down_payment_pct": 0.25,
+    "n_installments": 3,
+    "due": "month_end",
+    "fee_pct": 0.0,
+    "upfront_fee": 0,
+    "credit_cap": null,
+    "torob_titles": [
+      "امکان پرداخت قسطی بخشی از مبلغ در ۴ قسط",
+      "* تومان امروز و ۳ قسط تا انتهای *"
+    ],
+    "source_url": "https://www.rade.ir/installment/706177-تربپی/",
+    "checked_at": "2026-12-17",
+    "note": "«قسط اول در زمان خرید پرداخت می‌شود و سه قسط بعدی در پایان سه ماه آینده»، «بدون کارمزد». Torob offer text confirms 25% today and installments due at the end of each following month. Credit cap is per user. rade.ir was updated 11 Bahman 1404; torobpay.com has no terms page.",
+    "kind": "bnpl",
+    "guarantee": "",
+    "verified": true
+  },
+  {
+    "plan_id": "snapppay_4",
+    "provider": "اسنپ‌پی",
+    "down_payment_pct": 0.25,
+    "n_installments": 3,
+    "due": "month_end",
+    "fee_pct": 0.0,
+    "upfront_fee": 0,
+    "credit_cap": null,
+    "torob_titles": [
+      "امکان پرداخت قسطی بخشی از مبلغ در ۴ قسط"
+    ],
+    "source_url": "https://snapppay.ir/pay-in-four/",
+    "checked_at": "2026-12-17",
+    "note": "«تنها ۲۵ درصد مبلغ سفارش را هنگام خرید می‌پردازید و ۷۵ درصد باقی‌مانده را در سه قسط مساوی و بدون سود و کارمزد»، «مهلت پرداخت هر قسط تا پایان همان ماه است». No subscription fee. The homepage gives a 2–50M credit range in one place and «تا ۲۰۰ میلیون» in another; left null, set per user.",
+    "kind": "bnpl",
+    "guarantee": "",
+    "verified": true
+  },
+  {
+    "plan_id": "azkivam_18",
+    "provider": "ازکی‌وام",
+    "down_payment_pct": 0.0,
+    "n_installments": 18,
+    "due": "interval",
+    "interval_days": 30,
+    "annual_interest": 0.22,
+    "upfront_fee": 0,
+    "credit_cap": 100000000,
+    "torob_titles": [
+      "تا 100 میلیون، ۱۸ قسط (سود سالانه ۲۲٪)"
+    ],
+    "source_url": "https://azkivam.com/service/loan/",
+    "checked_at": "2026-12-17",
+    "note": "Torob badge: «تا 100 میلیون، ۱۸ قسط (سود سالانه ۲۲٪)». azkivam.com/service/loan: «بدون ضامن و پیش پرداخت»، «ضمانت: ۱ برگ چک صیادی»، «مدت بازپرداخت: تا ۲۴ ماه»، «سقف اعتبار خرید: تا 300 میلیون». The 22% rate and any fees are not stated on azkivam.com; terms here are from the badge. Credit-plan fee estimated at 19% of the loan, between the published 12-month (14%) and 24-month (24%) cases. Lenders confirm a credit-plan fee but publish no table; known cases in data/fee_evidence.json: SnappPay 200M loan needs «آمیتیست ۱» 28M for 12 months (14%) and «اوپال ۳» 48M for 24 months (24%); Digipay 70M/12 months 10.15M (14.5%). The fee grows with the term.",
+    "kind": "loan",
+    "guarantee": "چک صیادی",
+    "verified": false,
+    "fee_mode": "either",
+    "upfront_fee_pct": 0.19,
+    "fee_estimated": true
+  },
+  {
+    "plan_id": "digipay_12",
+    "provider": "دیجی پی",
+    "down_payment_pct": 0.0,
+    "n_installments": 12,
+    "due": "interval",
+    "interval_days": 30,
+    "annual_interest": 0.23,
+    "upfront_fee": 0,
+    "credit_cap": 100000000,
+    "torob_titles": [
+      "۱۲ قسط تا سقف ۱۰۰ میلیون با سود سالانه ۲۳٪"
+    ],
+    "source_url": "https://www.mydigipay.com/credit/c-credit/",
+    "checked_at": "2026-12-17",
+    "note": "Worked example on mydigipay.com/credit: 700M rial, 12 installments of 65,853,000 rial (total 790,242,000), «هزینه اشتراک 101٬500٬000 ریال», guarantee «سفته». Matches 23% nominal annual on a declining balance; the subscription is 14.5% of the loan, modelled as paid at purchase (the page does not say when). That example is the «برلیان» subscription tier; other tiers may differ. Late fee 0.25%/day (rules page).",
+    "kind": "loan",
+    "guarantee": "سفته الکترونیک",
+    "verified": true,
+    "upfront_fee_pct": 0.145,
+    "fee_mode": "either",
+    "fee_estimated": false
+  },
+  {
+    "plan_id": "technolife_24",
+    "provider": "تکنولایف (تکنوپی)",
+    "down_payment_pct": 0.0,
+    "n_installments": 24,
+    "due": "interval",
+    "interval_days": 30,
+    "annual_interest": 0.23,
+    "upfront_fee": 0,
+    "credit_cap": 150000000,
+    "torob_titles": [
+      "24 قسط تا سقف 150 میلیون تومان با سود سالانه 23%"
+    ],
+    "source_url": "https://www.technolife.com/landings/installment-payment",
+    "checked_at": "2026-12-17",
+    "note": "Technolife does not lend: its installment page lists third-party lenders; this badge is Technopay. «بدون نیاز به پیش‌پرداخت و ضامن»، loans «کارمزد هم دارد» with no amount. The badge terms (24 installments, 150M, 23%) appear nowhere on technolife.com, whose own FAQ says «اقساط ۱۲ و یا ۱۸ ماهه» up to 150M. Terms here are from the badge. Credit-plan fee estimated at 24% of the loan: the published 24-month case. Lenders confirm a credit-plan fee but publish no table; known cases in data/fee_evidence.json: SnappPay 200M loan needs «آمیتیست ۱» 28M for 12 months (14%) and «اوپال ۳» 48M for 24 months (24%); Digipay 70M/12 months 10.15M (14.5%). The fee grows with the term.",
+    "kind": "loan",
+    "guarantee": "چک صیادی",
+    "verified": false,
+    "torob_provider": "تکنولایف",
+    "fee_mode": "either",
+    "upfront_fee_pct": 0.24,
+    "fee_estimated": true
+  }
+]
