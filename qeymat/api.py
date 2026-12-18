@@ -111,7 +111,8 @@ def _clear_caches() -> None:
 
 
 @app.get("/")
-def index() -> FileResponse:
+@app.get("/p/{product_id}")  # result page; the same single-page app routes on the client
+def index(product_id: str | None = None) -> FileResponse:
     return FileResponse(WEB / "index.html")
 
 

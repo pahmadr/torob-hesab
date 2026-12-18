@@ -21,17 +21,19 @@
   b { font-weight: 700; }
   header { background: var(--card); border-bottom: 1px solid var(--line); }
   .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-  header .wrap { display: flex; align-items: baseline; gap: 16px; padding-top: 18px; padding-bottom: 16px; flex-wrap: wrap; }
-  h1 { margin: 0; font-size: 24px; font-weight: 800; }
+  header .wrap { display: flex; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 40px; font-weight: 800; line-height: 1.2; }
   h1 span { color: var(--accent); }
   .tagline { color: var(--muted); font-size: 15px; }
-  .snapshot { margin-inline-start: auto; color: var(--muted); font-size: 13px; }
+  .brand { display: grid; gap: 2px; }
+  .snapshot { color: var(--muted); font-size: 12px; }
+  header .wrap { justify-content: flex-end; }
 
   .layout { display: grid; gap: 20px; padding-top: 16px; padding-bottom: 40px; }
   .tagline details.what { display: inline-block; margin-inline-start: 10px; position: relative; }
   .tagline details.what summary { cursor: pointer; color: var(--info); font-size: 13.5px; list-style: none; }
   .tagline details.what summary::-webkit-details-marker { display: none; }
-  .tagline details.what p { position: absolute; z-index: 20; inset-inline-start: 0; top: 30px; width: min(440px, 86vw); margin: 0; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 13.5px; box-shadow: 0 8px 24px rgba(16,24,40,.12); }
+  .tagline details.what p { position: absolute; z-index: 20; inset-inline-end: 0; top: 30px; width: min(440px, 86vw); margin: 0; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 13.5px; box-shadow: 0 8px 24px rgba(16,24,40,.12); }
 
   /* settings: a header button opens a modal */
   .hbtn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 14px; font-weight: 600; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 10px; padding: 6px 12px; cursor: pointer; }
@@ -134,7 +136,7 @@
   .btn.buy.hbuy { height: 46px; padding: 0 28px; font-size: 15px; }
   .hwhy { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid #f3e1e2; font-size: 13px; color: var(--muted); }
   .divider { border: 0; border-top: 1px solid var(--line); margin: 28px 0 0; }
-  @media (max-width: 760px) { .hero { grid-template-columns: auto 1fr; } .hprice { text-align: right; } .btn.buy.hbuy { grid-column: 1 / -1; } }
+  @media (max-width: 760px) { .hero { grid-template-columns: auto minmax(0, 1fr); } .hprice { text-align: right; grid-column: 1 / -1; } .btn.buy.hbuy { grid-column: 1 / -1; } }
   .hero h3 { margin: 0; font-size: 19px; }
   .hero .kicker { color: var(--accent); font-size: 12.5px; font-weight: 700; }
   .verdict .why { margin: 10px 0 0; font-size: 14px; }
@@ -144,18 +146,78 @@
 
 
   /* phone picker */
-  .pick form { display: flex; gap: 8px; margin: 8px 0 12px; }
-  .pick input { flex: 1; font: inherit; font-size: 15px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; outline: 0; min-width: 0; }
-  .pick input:focus { border-color: var(--info); }
-  .phones { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
-  .phone { display: grid; grid-template-columns: 56px 1fr; gap: 10px; align-items: center; text-align: right; font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 10px 12px; cursor: pointer; color: var(--ink); }
-  .phone:hover { border-color: #98a2b3; }
+  .pick { text-align: center; padding-top: 36px; padding-bottom: 28px; overflow: hidden; }
+  .pick .brand { display: grid; gap: 0; justify-items: center; margin-bottom: 22px; }
+  .pick h1 { line-height: 1.05; }
+  .pick h2 { font-size: 19px; margin: 0 0 12px; }
+  .pick #searchBox, .pick .hint-line { width: 100%; max-width: 680px; margin-inline: auto; }
+  .pick .ask-out { text-align: right; }
+  #searchBox form { display: flex; gap: 8px; margin: 0; }
+  #searchBox input { flex: 1; font: inherit; font-size: 15px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; outline: 0; min-width: 0; box-shadow: 0 1px 2px rgba(16,24,40,.05); }
+  #searchBox input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+  /* two pages: search (/) and result (/p/<id>); the search box moves between them */
+  .page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; min-width: 0; }
+  .page[hidden] { display: none; }
+  /* search page: all white, search box in the middle of the screen, phones along the bottom */
+  body.home { background: #fff; }
+  body.home header { border-bottom-color: transparent; }
+  body.home .layout { padding-top: 0; padding-bottom: 0; }
+  body.home .pick { border: 0; border-radius: 0; background: none; padding: 0 0 28px;
+                    min-height: calc(100vh - 60px); min-height: calc(100dvh - 60px); display: flex; flex-direction: column; }
+  .home-top { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 24px 0 40px; }
+  body.home .phones { margin-top: 0; }
+  .hbrand { margin-inline-end: auto; font-size: 22px; font-weight: 800; color: var(--ink); line-height: 1.2; }
+  .hbrand span { color: var(--accent); }
+  .hbrand:hover { text-decoration: none; }
+  body.home .hbrand { visibility: hidden; }
+  .crow { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .hwhy { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
+  .howbtn { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .howbtn:hover { color: var(--ink); text-decoration: underline; }
+  dialog.dlg.wide { width: min(820px, 94vw); }
+  dialog.dlg.wide .dlg-body { max-height: 70vh; overflow-y: auto; display: block; }
+  .sources h2 { font-size: 16px; }
+  .sources .lab { display: inline-block; white-space: nowrap; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13.5px; color: var(--muted); padding: 0 4px; }
+  .crumbs a { color: var(--muted); }
+  .crumbs a:hover { color: var(--accent); text-decoration: none; }
+  .crumbs .sep { color: #c0c5cd; }
+  .crumbs [aria-current] { color: var(--ink); font-weight: 600; }
+  .rbar { display: grid; gap: 10px; padding: 14px 16px; }
+  .rbar > * { min-width: 0; }
+  .rbar:not(:has(.mrow)) { display: none; }
+  .ask-sum { font-size: 14px; display: grid; gap: 4px; }
+  .ask-sum .q { background: var(--warn-soft); color: #5c3b00; border-radius: 10px; padding: 8px 12px; }
+  #detail { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; min-width: 0; }
+  .si { min-width: 0; }
+  #detail .section { margin-top: 0; }
+  .mrow { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 4px; }
+  .mphone { flex: none; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 12px; padding: 6px 12px 6px 8px; background: #fff; font: inherit; cursor: pointer; color: var(--ink); text-align: right; transition: border-color .15s; }
+  .mphone:hover { border-color: #98a2b3; }
+  .mphone.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; background: var(--accent-soft); }
+  .mphone img { width: 36px; height: 36px; object-fit: contain; border-radius: 8px; background: #fff; }
+  .mphone .pn { font-size: 13px; font-weight: 700; white-space: nowrap; display: block; }
+  .mphone .pn small { font-weight: 400; color: var(--muted); }
+  .mphone .pp { font-size: 12px; color: var(--good); font-weight: 700; display: block; }
+  .phones { margin-top: 26px; }
+  /* phones scroll by on their own; hover or keyboard focus stops them */
+  .marquee { direction: ltr; overflow: hidden; margin-inline: -24px; padding: 4px 0;
+             mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+  .track { display: flex; width: max-content; animation: marquee var(--dur, 60s) linear infinite; }
+  .marquee:hover .track, .marquee:focus-within .track { animation-play-state: paused; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  .strip { display: flex; flex-wrap: wrap; justify-content: center; }
+  .phone { direction: rtl; flex: none; width: 168px; margin: 0 6px 8px; display: grid; justify-items: center; align-content: start; gap: 6px; text-align: center; font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 16px; padding: 14px 10px 12px; cursor: pointer; color: var(--ink); transition: transform .18s ease, border-color .18s, box-shadow .18s; }
+  .phone:hover { border-color: #98a2b3; transform: translateY(-3px); box-shadow: 0 8px 20px rgba(16,24,40,.08); }
   .phone.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; background: var(--accent-soft); }
-  .phone img { width: 56px; height: 56px; object-fit: contain; border-radius: 8px; background: #fff; }
-  .phone .pt { display: grid; gap: 2px; min-width: 0; }
+  .phone img { width: 100px; height: 100px; object-fit: contain; border-radius: 10px; background: #fff; }
+  .phone .pt { display: grid; gap: 3px; min-width: 0; width: 100%; }
   .phone .pn { font-weight: 700; font-size: 14px; }
+  .phone .pn bdi { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .phone .pn small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .phone .pp { font-size: 12.5px; color: var(--good); font-weight: 600; }
+  .phone .pp { font-size: 13px; color: var(--good); font-weight: 700; }
+  @media (prefers-reduced-motion: reduce) { .track { animation: none; } .marquee { overflow-x: auto; } }
 
   /* method tabs */
   .tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
@@ -218,9 +280,15 @@
 
   .btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 0 18px; background: var(--accent); color: #fff; cursor: pointer; }
   .btn.soft { background: var(--ai-soft); color: var(--ai); padding: 6px 14px; font-size: 13.5px; }
+  .more { display: flex; align-items: center; gap: 6px; margin: 16px auto 0; padding: 8px 14px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--muted); cursor: pointer; }
+  .more:hover { color: var(--ink); }
+  .more.busy { cursor: default; }
+  .more.busy svg { animation: bob .8s ease-in-out infinite alternate; }
+  @keyframes bob { to { transform: translateY(3px); } }
+  @media (prefers-reduced-motion: reduce) { .more.busy svg { animation: none; } }
   .btn.plain { background: #eef0f3; color: var(--ink); padding: 6px 14px; font-size: 13.5px; font-weight: 600; margin-top: 10px; }
   .btn:disabled { opacity: .6; cursor: default; }
-  .hint-line { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+  .hint-line { margin-top: 8px; font-size: 12.5px; color: var(--muted); }
   .ask-out .err { background: var(--accent-soft); color: #8a1f27; border-radius: 10px; padding: 8px 12px; }
   .phone .from-link { font-size: 11px; color: var(--accent); font-weight: 700; }
   .ask-out { margin-top: 10px; font-size: 14px; display: grid; gap: 6px; }
@@ -230,16 +298,57 @@
   .tc { width: 1.25em; height: 1.25em; vertical-align: -0.28em; margin-inline-end: 4px; image-rendering: pixelated; }
   .btn .tc { background: #fff; border-radius: 50%; padding: 3px; width: 1.6em; height: 1.6em; vertical-align: -0.5em; margin-inline-end: 6px; }
   .filter-note { font-size: 13.5px; color: var(--muted); margin: -4px 0 10px; }
+
+  /* phones */
+  @media (max-width: 600px) {
+    body { font-size: 14.5px; }
+    .wrap { padding: 0 12px; }
+    header .wrap { flex-wrap: nowrap; padding-top: 8px; padding-bottom: 8px; }
+    .tagline { display: none; }  /* the same text opens from «این مبلغ را چطور حساب می‌کنیم؟» */
+    .hbrand { font-size: 20px; }
+    .layout { padding-top: 12px; padding-bottom: 24px; gap: 14px; }
+    .page, #detail { gap: 14px; }
+    .panel { padding: 16px 14px; border-radius: 12px; }
+    h1 { font-size: 34px; }
+    body.home .pick { padding: 0 0 16px; min-height: calc(100vh - 56px); min-height: calc(100dvh - 56px); }
+    .home-top { padding: 16px 2px 28px; }
+    .pick h2 { font-size: 17px; }
+    #searchBox form { flex-direction: column; }
+    #searchBox .btn { height: 46px; }
+    .phones { margin-top: 18px; }
+    .marquee { margin-inline: -14px; }
+    .phone { width: 140px; margin: 0 4px 6px; padding: 12px 8px 10px; }
+    .phone img { width: 82px; height: 82px; }
+    .crumbs { font-size: 12.5px; padding: 0 2px; }
+    .ptitle { gap: 12px; margin-bottom: 12px; }
+    .ptitle img { width: 68px; height: 68px; padding: 4px; }
+    .ptitle h2 { font-size: 15.5px; line-height: 1.6; }
+    .verdict { padding: 14px 12px; }
+    .hero { gap: 12px; }
+    .hero h3 { font-size: 16px; }
+    .hprice b { font-size: 23px; }
+    .hwhy { font-size: 12.5px; }
+    .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .tab { padding: 10px; column-gap: 8px; }
+    .tab .tn b { font-size: 14px; }
+    .store { padding: 12px; gap: 10px; }
+    .store .sp b { font-size: 16px; }
+    .btn.buy { height: 40px; }
+    .fld { grid-template-columns: 1fr; gap: 4px; }
+    /* dialogs become bottom sheets */
+    dialog.dlg, dialog.dlg.wide { width: 100vw; max-width: 100vw; margin: auto 0 0; border-radius: 18px 18px 0 0; max-height: 88vh; }
+    dialog.dlg.wide .dlg-body { max-height: calc(88vh - 70px); }
+    .dlg-body { padding: 14px 16px; }
+  }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <h1>ترب<span>‌حساب</span></h1>
+    <a class="hbrand" href="/" id="homeLink">ترب<span>‌حساب</span></a>
     <div class="tagline">
       <details class="what"><summary>چطور حساب می‌کنیم؟</summary>
         <p>وقتی قسطی می‌خری، بخشی از پول را ماه‌های بعد می‌دهی. تا آن موقع پول کم‌ارزش‌تر شده، پس آن قسط‌ها امروز کمتر می‌ارزند. «در عمل می‌پردازی» جمع همه‌ی پرداخت‌هایت است به پول امروز. با آن می‌شود نقدی، قسطی و وام را منصفانه کنار هم گذاشت.</p></details></div>
-    <div class="snapshot" id="snapshot"></div>
     <button class="hbtn" id="settingsBtn" type="button" aria-haspopup="dialog">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
       تنظیمات <span class="dot" id="setBadge"></span></button>
@@ -274,19 +383,35 @@
     <div class="dlg-foot"><button class="btn" id="settingsDone" type="button">نمایش نتیجه</button></div>
   </dialog>
 
+  <dialog class="dlg wide" id="sourcesDlg">
+    <div class="dlg-head"><h2>این مبلغ را چطور حساب می‌کنیم؟</h2><button class="dlg-x" id="sourcesClose" type="button" aria-label="بستن">×</button></div>
+    <div class="dlg-body sources" id="sources"></div>
+  </dialog>
+
   <main>
-    <section class="panel pick">
-      <h2>کدام گوشی را می‌خواهی؟</h2>
-      <form id="askForm"><input id="askText" autocomplete="off" placeholder="اسمش را بنویس، یا لینک صفحه‌اش در ترب را اینجا بگذار؛ مثلاً: سامسونگ ۲۵۶ گیگ، ماهی حداکثر ۱۰ میلیون قسط"><button class="btn" id="askBtn"><img class="tc" src="/logos/torob-chat.webp" alt="">پیدا کن</button></form>
-      <div class="hint-line">گوشی‌ات این پایین نیست؟ لینکش را از ترب کپی کن و بالا بگذار تا همین حالا قیمت‌هایش را بگیریم.</div>
-      <div class="ask-out" id="askOut"></div>
-      <div class="filter-note" id="filterNote"></div>
-      <div class="phones" id="phones"></div>
-    </section>
+    <!-- page 1: search -->
+    <div class="page" id="pgSearch">
+      <section class="panel pick">
+        <div class="home-top">
+        <div class="brand"><h1>ترب<span>‌حساب</span></h1><div class="snapshot" id="snapshot"></div></div>
+        <h2>چه چیزی می‌خواهی بخری؟</h2>
+        <div id="searchBox">
+          <form id="askForm"><input id="askText" autocomplete="off" placeholder="اسم گوشی، یا لینک هر محصولی در ترب؛ مثلاً: سامسونگ ۲۵۶ گیگ، قسط ماهی ۱۰ میلیون"><button class="btn" id="askBtn"><img class="tc" src="/logos/torob-chat.webp" alt="">پیدا کن</button></form>
+          <div class="ask-out" id="askOut"></div>
+        </div>
+        </div>
+        <div class="phones" id="phones"></div>
+      </section>
+    </div>
 
-    <section class="panel" id="detail"><div class="empty">یک گوشی را از بالا انتخاب کن</div></section>
-
-    <details class="panel sources"><summary><b>این عددها از کجا آمده؟</b></summary><div id="sources"></div></details>
+    <!-- page 2: result -->
+    <div class="page" id="pgResult" hidden>
+      <div class="crow">
+        <nav class="crumbs" id="crumbs" aria-label="مسیر"></nav>
+      </div>
+      <section class="panel rbar" id="matches"></section>
+      <div id="detail"></div>
+    </div>
   </main>
 </div>
 
@@ -367,33 +492,47 @@ function renderRate() {
 
 // ---------- step 1: pick a phone
 
-let PHONES = [];  // overview rows: best way to buy each phone under the current limits
+let PHONES = [];
+let LAST_ASK = null;  // {text, summary}: the last free-text search, for the breadcrumb and the matches box  // overview rows: best way to buy each phone under the current limits
 
 async function loadPhones() {
   PHONES = await (await fetch('/api/overview?' + params())).json();
   renderPhones();
+  renderMatches();
 }
 function phoneName(p) {
   const spec = [p.storage_gb ? `${fa(p.storage_gb, 0)} گیگ` : '', p.ram_gb ? 'رم ' + fa(p.ram_gb, 0) : '', p.variant_note ? esc(p.variant_note) : ''].filter(Boolean).join('، ');
   return `<bdi>${esc([p.brand, p.model].filter(Boolean).join(' '))}</bdi>${spec ? ` <small>${spec}</small>` : ''}`;
 }
 const imgOf = (id) => (META.products.find((p) => p.product_id === id) || {}).image || '';
+const priceOf = (r) => r.best ? `از ${mil(r.best.real_price)}` : 'با شرایط تو نمی‌شود';
+// Search page: every phone in the snapshot.
 function renderPhones() {
   const byId = Object.fromEntries(META.products.map((p) => [p.product_id, p]));
-  let rows = PHONES;
-  if (filterIds && filterIds.length) rows = rows.filter((r) => filterIds.includes(r.product_id));
-  $('filterNote').innerHTML = filterIds && filterIds.length
-    ? `${fa(rows.length, 0)} گوشی با درخواستت جور است. <a href="#" id="clearFilter">همه را نشان بده</a>` : '';
-  const cf = $('clearFilter');
-  if (cf) cf.onclick = (ev) => { ev.preventDefault(); filterIds = null; renderPhones(); };
-  $('phones').innerHTML = rows.map((r) => {
+  const rows = PHONES;
+  const cards = (hidden) => rows.map((r) => {
     const p = byId[r.product_id];
-    const price = r.best ? `از ${mil(r.best.real_price)}` : 'با شرایط تو نمی‌شود';
-    return `<button class="phone ${r.product_id === selected ? 'on' : ''}" data-id="${r.product_id}">
+    const price = priceOf(r);
+    return `<button class="phone ${r.product_id === selected ? 'on' : ''}" data-id="${r.product_id}"${hidden ? ' aria-hidden="true" tabindex="-1"' : ''}>
       <img src="${esc(p.image || '')}" alt="" loading="lazy" referrerpolicy="no-referrer">
       <span class="pt">${p.imported ? '<span class="from-link">از لینک تو</span>' : ''}<span class="pn">${phoneName(p)}</span><span class="pp">${price}</span></span></button>`;
   }).join('');
+  // enough phones: a moving strip (two copies, so the loop has no seam); a few: a still, centered row
+  $('phones').innerHTML = rows.length >= 6
+    ? `<div class="marquee"><div class="track" style="--dur:${rows.length * 4}s">${cards(false)}${cards(true)}</div></div>`
+    : `<div class="strip">${cards(false)}</div>`;
   document.querySelectorAll('#phones .phone').forEach((b) => b.onclick = () => select(b.dataset.id));
+}
+// Result page: the other phones that matched the last request, to switch between them.
+function renderMatches() {
+  const byId = Object.fromEntries(META.products.map((p) => [p.product_id, p]));
+  const rows = filterIds ? PHONES.filter((r) => filterIds.includes(r.product_id) && byId[r.product_id]) : [];
+  if (rows.length < 2) { $('matches').innerHTML = ''; return; }
+  $('matches').innerHTML = `${LAST_ASK ? `<div class="ask-sum">${LAST_ASK.summary}</div>` : ''}<div class="muted small">${fa(rows.length, 0)} گوشی با درخواستت جور است:</div>
+    <div class="mrow">${rows.map((r) => `<button class="mphone ${r.product_id === selected ? 'on' : ''}" data-id="${r.product_id}">
+      <img src="${esc(byId[r.product_id].image || '')}" alt="" loading="lazy" referrerpolicy="no-referrer">
+      <span><span class="pn">${phoneName(byId[r.product_id])}</span><span class="pp">${priceOf(r)}</span></span></button>`).join('')}</div>`;
+  document.querySelectorAll('#matches .mphone').forEach((b) => b.onclick = () => select(b.dataset.id));
 }
 
 // ---------- step 2: the cheapest way, then stores for any method
@@ -404,7 +543,7 @@ function noInstReason() {
   if ($('cash').value.trim()) lim.push('پولی که امروز داری');
   if ($('creditCap').value.trim()) lim.push('سقف اعتبارت');
   return lim.length ? `خرید قسطی با ${lim.join(' و ')} جور درنمی‌آید.`
-    : 'قسطی خریدن اینجا به‌صرفه نیست، چون فروشنده‌های قسطی گوشی را گران‌تر می‌فروشند.';
+    : 'قسطی خریدن اینجا به‌صرفه نیست، چون فروشنده‌های قسطی این محصول را گران‌تر می‌فروشند.';
 }
 // The answer in one row: what you pay (and its sum), what it really costs, and the buy button.
 function hero(b, d) {
@@ -418,14 +557,14 @@ function hero(b, d) {
   return `<div class="verdict">
     <div class="hero">${logo(b.plan, 'lg')}
       <div class="hinfo">
-        <div class="kicker">ارزان‌ترین راه خرید این گوشی</div>
+        <div class="kicker">ارزان‌ترین راه خرید این محصول</div>
         <h3>${isCash ? 'نقدی' : `قسطی با ${esc(b.plan.provider)}`}، از فروشگاه «${esc(b.seller)}»</h3>
         <div class="math">${math}</div>
       </div>
       <div class="hprice"><b>${mil(b.real_price)}</b><span>${save >= 50000 ? `در عمل ${mil(save)} کمتر از خرید نقدی می‌پردازی` : 'در عمل می‌پردازی'}</span></div>
       <a class="btn buy hbuy" href="${shopUrl(b)}" target="_blank" rel="noopener">خرید</a>
     </div>
-    <p class="hwhy">${why}</p>
+    <div class="hwhy"><span>${why}</span><button class="linkbtn howbtn" type="button" data-how aria-haspopup="dialog">این مبلغ را چطور حساب می‌کنیم؟</button></div>
     <div class="explain" id="explain"></div>
   </div>`;
 }
@@ -464,18 +603,36 @@ function storesHtml(animFrom) {
   return `${pl.kind === 'loan' ? `<p class="muted small loan-line">همه‌ی این‌ها ${esc(pl.guarantee)} و اعتبارسنجی می‌خواهند. هزینه‌ی «طرح اعتباری»${pl.fee_estimated ? ' (تخمینی)' : ''} در عدد هر فروشگاه حساب شده.</p>` : ''}
     <div class="stores"><div class="store-head"><span>فروشگاه</span><span>قیمت فروشگاه</span><span>پرداخت</span><span>در عمل می‌پردازی</span></div>
     ${bm.offers.map((e, i) => storeRow(e, i, top, i >= animFrom ? i - animFrom : -1)).join('')}</div>
-    ${bm.total > bm.offers.length ? `<button class="btn plain" id="more">${fa(Math.min(10, bm.total - bm.offers.length), 0)} فروشگاه دیگر</button>` : ''}`;
+    ${bm.total > bm.offers.length ? `<button class="more" id="more" type="button"><span>${fa(bm.total - bm.offers.length, 0)} فروشگاه دیگر</span>${CHEVRON}</button>` : ''}`;
 }
-function bindStores() {
+const CHEVRON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+// Infinite scroll: the next 10 stores load when the "more" button comes near the screen; clicking it works too.
+let moreObserver = null, loadingMore = false;
+async function loadMore() {
   const more = $('more');
-  if (more) more.onclick = async () => {
-    more.disabled = true;
+  if (!more || loadingMore) return;
+  loadingMore = true;
+  more.disabled = true;
+  more.classList.add('busy');
+  more.querySelector('span').textContent = 'در حال آوردن فروشگاه‌های بیشتر…';
+  const method = METHOD, id = selected;
+  try {
     const before = (DETAIL.by_method[METHOD] || { offers: [] }).offers.length;
     shown += 10;
-    DETAIL = await fetchDetail();
+    const d = await fetchDetail();
+    if (method !== METHOD || id !== selected) return;  // the user moved on meanwhile
+    DETAIL = d;
     $('storesBox').innerHTML = storesHtml(before);  // only the new rows animate
     bindStores();
-  };
+  } finally { loadingMore = false; }
+}
+function bindStores() {
+  if (moreObserver) moreObserver.disconnect();
+  const more = $('more');
+  if (!more) return;
+  more.onclick = loadMore;
+  moreObserver = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) loadMore(); }, { rootMargin: '0px 0px 300px 0px' });
+  moreObserver.observe(more);
 }
 // Switch method without reloading: fade the list out, then bring the new rows in.
 function switchMethod(id) {
@@ -502,6 +659,11 @@ async function loadDetail() {
   el.classList.add('loading');
   const d = await fetchDetail();
   el.classList.remove('loading');
+  if (!d.product) {
+    el.innerHTML = '<section class="panel"><div class="empty">این محصول را پیدا نکردیم. <a href="/" data-home>برگرد به جستجو</a></div></section>';
+    el.querySelector('[data-home]').onclick = (ev) => { ev.preventDefault(); go('/'); };
+    return;
+  }
   DETAIL = d;
   const p = d.product;
   CHEAPEST = d.cheapest_cash;
@@ -511,18 +673,18 @@ async function loadDetail() {
   if (!METHOD || !avail.includes(METHOD)) METHOD = best ? best.plan.id : avail[0];
   const head = `<div class="ptitle"><img src="${esc(imgOf(p.product_id))}" alt="${esc(p.model)}" referrerpolicy="no-referrer">
     <div><h2>${esc(p.torob_title)}</h2>
-    <span class="muted small">${fa(d.offers, 0)} فروشگاه این گوشی را دارند. <a href="${esc(p.source_url)}" target="_blank" rel="noopener">دیدن در ترب</a></span></div></div>`;
+    <span class="muted small">${fa(d.offers, 0)} فروشگاه این محصول را دارند. <a href="${esc(p.source_url)}" target="_blank" rel="noopener">دیدن در ترب</a></span></div></div>`;
   if (!best) {
-    el.innerHTML = head + '<div class="verdict v-cash"><h3>با شرایطی که گفتی، راهی برای خرید این گوشی نمانده</h3><p>سقف قسط ماهانه یا پول نقدت را بیشتر کن.</p></div>';
+    el.innerHTML = '<section class="panel">' + head + '<div class="verdict v-cash"><h3>با شرایطی که گفتی، راهی برای خرید این محصول نمانده</h3><p>سقف قسط ماهانه یا پول نقدت را بیشتر کن.</p></div></section>';
     return;
   }
-  el.innerHTML = `${head}${hero(best, d)}
-    <hr class="divider">
-    <div class="section"><h3>با روش دیگری می‌خواهی بخری؟</h3>
+  el.innerHTML = `<section class="panel">${head}${hero(best, d)}</section>
+    <section class="panel section"><h3>با روش دیگری می‌خواهی بخری؟</h3>
       <p class="sub">یک روش را انتخاب کن تا فروشگاه‌هایش را از ارزان به گران ببینی. «از …» یعنی ارزان‌ترین فروشگاهِ آن روش.</p>
       ${methodTabs(d, METHOD)}
       <div id="storesBox">${storesHtml(0)}</div>
-    </div>`;
+    </section>`;
+  el.querySelector('[data-how]').onclick = () => $('sourcesDlg').showModal();
   const eb = $('explainBtn');
   if (eb) eb.onclick = loadExplain;  // no explain button on the cash answer
   if (autoExplain) { autoExplain = false; loadExplain(); }
@@ -541,13 +703,45 @@ async function loadExplain() {
   box.innerHTML = `${badge}<p>${esc(r.text)}</p>`;
 }
 
-function select(id) {
-  selected = id;
-  shown = 10;
-  METHOD = null;
-  renderPhones();
+function select(id) { go(`/p/${id}`); }
+
+// ---------- two pages: / (search) and /p/<product_id> (result), with real URLs and the back button
+
+function go(path) {
+  if (location.pathname !== path) history.pushState(null, '', path);
+  route();
+}
+// ترب‌حساب › جستجوی «…» (only after a search that matched this phone) › the phone
+function renderCrumbs(p) {
+  const sep = '<span class="sep" aria-hidden="true">‹</span>';
+  const parts = ['<a href="/" data-home>ترب‌حساب</a>'];
+  if (LAST_ASK && filterIds && filterIds.includes(selected)) parts.push(`<a href="/" data-search>جستجوی «${esc(LAST_ASK.text)}»</a>`);
+  parts.push(`<span aria-current="page">${p ? phoneName(p) : 'محصول'}</span>`);
+  $('crumbs').innerHTML = parts.join(sep);
+  $('crumbs').querySelector('[data-home]').onclick = (ev) => { ev.preventDefault(); go('/'); };
+  const sb = $('crumbs').querySelector('[data-search]');
+  if (sb) sb.onclick = (ev) => { ev.preventDefault(); go('/'); $('askText').value = LAST_ASK.text; $('askText').focus(); };
+}
+function route() {
+  const m = location.pathname.match(/^\/p\/([0-9a-f-]{36})\/?$/i);
+  const wasResult = !$('pgResult').hidden;
+  document.body.classList.toggle('home', !m);
+  $('pgSearch').hidden = !!m;
+  $('pgResult').hidden = !m;
+  window.scrollTo(0, 0);
+  if (!m) {
+    selected = null;
+    if (wasResult) $('askOut').innerHTML = '';
+    document.title = 'ترب‌حساب';
+    return;
+  }
+  if (selected !== m[1]) { selected = m[1]; shown = 10; METHOD = null; }
+  const p = META.products.find((x) => x.product_id === selected);
+  document.title = p ? `${[p.brand, p.model].filter(Boolean).join(' ')} | ترب‌حساب` : 'ترب‌حساب';
+  renderCrumbs(p);
+  renderMatches();
+  $('detail').innerHTML = '<section class="panel"><div class="empty">در حال حساب کردن…</div></section>';
   loadDetail();
-  $('detail').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 // ---------- free-text request
@@ -565,7 +759,7 @@ async function importLink(url) {
     filterIds = null;
     await loadPhones();
     const p = META.products.find((x) => x.product_id === j.product_id);
-    $('askOut').innerHTML = `<div class="muted small">${j.fetched ? `قیمت‌های ${fa(p.offers, 0)} فروشگاه همین حالا از ترب گرفته شد.` : 'این گوشی را از قبل داشتیم.'}</div>`;
+    $('askOut').innerHTML = `<div class="muted small">${j.fetched ? `قیمت‌های ${fa(p.offers, 0)} فروشگاه همین حالا از ترب گرفته شد.` : 'این محصول را از قبل داشتیم.'}</div>`;
     $('askText').value = '';
     select(j.product_id);
   } finally { $('askBtn').disabled = false; }
@@ -596,11 +790,13 @@ async function ask(ev) {
     if (n.show_loans === false) parts.push('بدون وام');
     const src = r.source === 'claude' ? `<span class="src ai">${TC}ترب چت فهمید</span>`
       : `<span class="src" title="${esc(r.error || '')}">ترب چت در دسترس نیست؛ با قاعده‌های ساده فهمیدیم</span>`;
-    $('askOut').innerHTML = `<div>${src} ${esc(n.understood || '')}</div><div class="muted small">فیلترها: ${parts.join('، ')}. می‌توانی از «تنظیمات» بالای صفحه عوضشان کنی.</div>`
+    const summary = `<div>${src} ${esc(n.understood || '')}</div><div class="muted small">فیلترها: ${parts.join('، ')}. می‌توانی از «تنظیمات» بالای صفحه عوضشان کنی.</div>`
       + (n.question ? `<div class="q">${esc(n.question)}</div>` : '');
+    LAST_ASK = { text, summary };
+    $('askOut').innerHTML = summary;
     await loadPhones();
-    const first = document.querySelector('#phones .phone');
-    if (first) { autoExplain = true; select(first.dataset.id); }
+    const first = PHONES.find((r) => !filterIds || filterIds.includes(r.product_id));
+    if (first) { autoExplain = true; select(first.product_id); }
   } finally { $('askBtn').disabled = false; }
 }
 
@@ -609,7 +805,8 @@ async function ask(ev) {
 function renderSources() {
   const plans = META.plans.map((p) => `<li><b>${esc(p.provider)}</b> (${p.kind === 'loan' ? 'وام' : '۴ قسط'})${p.verified ? '' : '، <span class="lab warn">شرایط فقط از برچسب ترب</span>'}${p.fee_estimated ? '، <span class="lab warn">هزینه‌ی طرح اعتباری تخمینی</span>' : ''}،
       <a href="${esc(p.source_url)}" target="_blank" rel="noopener">منبع</a>، بررسی ${esc(faDigits(p.checked_at))}</li>`).join('');
-  $('sources').innerHTML = `<p>قیمت‌ها از ترب است. همه‌ی عددها را کد حساب می‌کند، نه ترب چت (هوش مصنوعی). شرایط هر روش پرداخت:</p><ul>${plans}</ul>`;
+  $('sources').innerHTML = `<p>وقتی قسطی می‌خری، بخشی از پول را ماه‌های بعد می‌دهی. تا آن موقع پول کم‌ارزش‌تر شده، پس آن قسط‌ها امروز کمتر می‌ارزند. «در عمل می‌پردازی» جمع همه‌ی پرداخت‌هایت است به پول امروز، با نرخی که در «تنظیمات» انتخاب کرده‌ای. هزینه‌ی طرح اعتباری وام‌ها هم در همین عدد حساب شده.</p>
+    <p>قیمت‌ها از ترب است. همه‌ی عددها را کد حساب می‌کند، نه ترب چت (هوش مصنوعی). شرایط هر روش پرداخت:</p><ul>${plans}</ul>`;
 }
 
 async function renderChecks() {
@@ -630,7 +827,7 @@ function renderBadge() {
 function refresh() {
   renderBadge();
   clearTimeout(timer);
-  timer = setTimeout(() => { loadPhones(); loadDetail(); }, 120);
+  timer = setTimeout(() => { loadPhones(); if (selected) loadDetail(); }, 120);
 }
 
 async function init() {
@@ -649,13 +846,16 @@ async function init() {
   const dlg = $('settingsDlg');
   $('settingsBtn').onclick = () => dlg.showModal();
   $('settingsClose').onclick = $('settingsDone').onclick = () => dlg.close();
-  dlg.onclick = (ev) => { if (ev.target === dlg) dlg.close(); };  // click on the backdrop
+  const sdlg = $('sourcesDlg');
+  $('sourcesClose').onclick = () => sdlg.close();
+  for (const d of [dlg, sdlg]) d.onclick = (ev) => { if (ev.target === d) d.close(); };  // click on the backdrop
   renderRate();
   renderSources();
   renderChecks();
+  $('homeLink').onclick = (ev) => { ev.preventDefault(); go('/'); };
+  window.onpopstate = route;
   await loadPhones();
-  const first = document.querySelector('#phones .phone');
-  if (first) { selected = first.dataset.id; renderPhones(); loadDetail(); }
+  route();
   const q = new URLSearchParams(location.hash.slice(1)).get('q');  // demo links: /#q=...
   if (q) { $('askText').value = q; ask(new Event('submit')); }
 }
