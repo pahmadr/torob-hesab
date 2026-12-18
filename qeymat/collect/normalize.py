@@ -17,11 +17,33 @@ DATA = ROOT / "data"
 
 BRANDS = {"سامسونگ": "Samsung", "شیائومی": "Xiaomi", "پوکو": "Xiaomi", "اپل": "Apple", "آیفون": "Apple"}
 FA_DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")
-# Torob's canonical title: «گوشی سامسونگ (ویتنام) A36 5G | حافظه 256 رم 8 گیگابایت (بدون رجیستر)»
+# Torob's canonical title: «گوشی سامسونگ (ویتنام) A36 5G | حافظه 256 رم 8 گیگابایت (بدون رجیستر)»,
+# for iPhones «گوشی آیفون 17 پرو مکس | حافظه 256 گیگابایت دو سیم‌کارت نات اکتیو (بدون رجیستر)» or «… 1 ترابایت …»
 TITLE_RE = re.compile(
-    r"^گوشی\s+(?P<brand>\S+)(?P<pre>.*?)\s*\|\s*حافظه\s+(?P<storage>\d+)(?:\s+رم\s+(?P<ram>\d+))?\s+گیگابایت(?P<rest>.*)$"
+    r"^گوشی\s+(?P<brand>\S+)(?P<pre>.*?)\s*\|\s*حافظه\s+(?P<storage>\d+)(?:\s+رم\s+(?P<ram>\d+))?\s+(?P<unit>گیگابایت|ترابایت)(?P<rest>.*)$"
 )
 MIN_OFFERS = 10
+APPLE_MIN_OFFERS = 3  # unregistered iPhones are sold by only a handful of shops
+# How sellers write an iPhone's registration (رجیستر) status; ai_offline uses these to check each listing.
+_REG = r"(?:رجیستر|ریجستر|رجستر)"
+UNREGISTERED = re.compile(rf"بدون\s*(?:کد\s*)?(?:گارانتی\s*و\s*)?{_REG}|نات\s*رج|نان\s*{_REG}|{_REG}ی?\s*نشده|non[\s-]*reg|not\s*reg", re.I)
+REGISTERED = re.compile(rf"{_REG}ی?\s*\u200c?\s*شده|با\s*(?:کد\s*)?{_REG}|کد\s*{_REG}|{_REG}ی?\s*(?:شرکتی|گارانتی)", re.I)
+IPHONE_WORDS = {"پرو": "Pro", "مکس": "Max", "پلاس": "Plus", "ایر": "Air", "مینی": "mini"}
+
+
+def _apple(m: re.Match, pre: str) -> dict:
+    """Torob's iPhone titles carry registration, activation and SIM after the storage; spell them out."""
+    rest = m["rest"]
+    model = "iPhone " + " ".join(IPHONE_WORDS.get(w, w) for w in pre.split())
+    notes = []
+    if "دو سیم" in rest:
+        notes.append("دو سیم‌کارت")
+    elif "بدون سیم" in rest:
+        notes.append("بدون سیم‌کارت")
+    notes.append("نات اکتیو" if re.search(r"نات\s*\u200c?\s*اکتیو", rest) else "اکتیو" if "اکتیو" in rest else "")
+    registered = "بدون رجیستر" not in rest
+    notes.append("رجیستر شده" if registered else "بدون رجیستر")
+    return {"model": model, "variant_note": "، ".join(n for n in notes if n), "registered": registered}
 
 
 def parse_title(name: str) -> dict | None:
@@ -34,13 +56,16 @@ def parse_title(name: str) -> dict | None:
     brand = BRANDS.get(m["brand"], m["brand"])
     if m["brand"] == "پوکو":
         model = f"Poco {model}"
+    storage = int(m["storage"]) * (1024 if m["unit"] == "ترابایت" else 1)
+    if m["brand"] == "آیفون":
+        return {"brand": "Apple", "storage_gb": storage, "ram_gb": None, **_apple(m, pre)}
     return {
         "brand": brand,
         "model": re.sub(r"\s+", " ", model),
-        "storage_gb": int(m["storage"]),
+        "storage_gb": storage,
         "ram_gb": int(m["ram"]) if m["ram"] else None,
         "variant_note": "، ".join(notes + ([m["rest"].strip()] if m["rest"].strip() and "(" not in m["rest"] else [])),
-        "registered": not any("بدون رجیستر" in n or "نات اکتیو" in n for n in notes + [m["rest"]]),
+        "registered": not any("بدون رجیستر" in n for n in notes + [m["rest"]]),
     }
 
 
@@ -61,7 +86,7 @@ def match_plan(provider: dict, plans: list[dict]) -> str | None:
 def normalize_details(d: dict, plans: list[dict], strict: bool = True) -> tuple[dict | None, list[dict], Counter, str | None]:
     """One Torob details response -> (product, offers, unmatched provider texts, skip reason).
 
-    strict=True is the snapshot rule (new phones only, no Apple, enough offers). A pasted link uses
+    strict=True is the snapshot rule (new phones only, enough offers; iPhones only new and not activated). A pasted link uses
     strict=False: any product with at least one usable offer, titled as Torob titles it.
     """
     unmatched: Counter = Counter()
@@ -70,17 +95,26 @@ def normalize_details(d: dict, plans: list[dict], strict: bool = True) -> tuple[
     if strict:
         if parsed is None or "استوک" in name:
             return None, [], unmatched, "used or unparsed"
-        if parsed["brand"] == "Apple":  # see DEFAULT_QUERIES in torob.py
-            return None, [], unmatched, "Apple left out"
+        if parsed["brand"] == "Apple" and not re.fullmatch(r"iPhone \d+e?( Pro| Plus| Air| mini)?( Max)?", parsed["model"]):
+            return None, [], unmatched, "not an iPhone model"
+        if parsed["brand"] == "Apple" and "نات اکتیو" not in parsed["variant_note"]:  # see APPLE_QUERIES in torob.py
+            return None, [], unmatched, "activated iPhone"
     rows = [
         o for o in (d.get("products_info") or {}).get("result", [])
         if o.get("availability") and not o.get("is_price_unreliable") and o.get("price")
     ]
-    if len(rows) < (MIN_OFFERS if strict else 1):
+    min_offers = (APPLE_MIN_OFFERS if parsed and parsed["brand"] == "Apple" else MIN_OFFERS) if strict else 1
+    if len(rows) < min_offers:
         return None, [], unmatched, f"{len(rows)} offers"
     if parsed is None:  # not a phone title Torob-style: keep the whole name as the model
         parsed = {"brand": "", "model": name, "storage_gb": None, "ram_gb": None, "variant_note": "",
                   "registered": "بدون رجیستر" not in name}
+    if parsed["brand"] == "Apple" and parsed["registered"]:
+        # Torob often leaves «بدون رجیستر» out of a new model's title while most sellers say it: go with the sellers
+        unreg = sum(bool(UNREGISTERED.search(o.get("name1") or "")) for o in rows)
+        if unreg * 2 > len(rows):
+            parsed = {**parsed, "registered": False,
+                      "variant_note": parsed["variant_note"].replace("رجیستر شده", "بدون رجیستر (طبق فروشنده‌ها)")}
     pid = d["random_key"]
     product = {
         "product_id": pid,

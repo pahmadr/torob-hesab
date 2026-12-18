@@ -226,6 +226,7 @@ def _clean_need(raw: dict, products: dict[str, dict]) -> dict:
 BRAND_WORDS = {
     "Samsung": ("سامسونگ", "samsung", "گلکسی", "galaxy"),
     "Xiaomi": ("شیائومی", "شیامی", "xiaomi", "ردمی", "redmi", "پوکو", "poco"),
+    "Apple": ("آیفون", "ایفون", "اپل", "iphone", "apple"),
 }
 
 

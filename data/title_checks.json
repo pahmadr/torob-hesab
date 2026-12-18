@@ -1133,6 +1133,12 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی سامسونگ مدل Galaxy S25 FE 5G ظرفیت 256 گیگابایت رم 8 گیگابایت ا Samsung Galaxy S25 FE Dual SIM 256GB And 8GB RAM Mobile Phone"
  },
+ "28cda1c7-adab-4cd8-acaf-dd419b719b69": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "Galaxy S25 FE 5G matches the catalog model; spacing/extra text does not contradict storage, RAM, or Vietnam variant.",
+  "raw_title": "گوشی سامسونگ Galaxy S 25 FE 5G ا سامسونگ | سامسونگ Galaxy S 25 FE 5G"
+ },
  "3758bf3d-a769-474c-a5ed-f0de850769f6": {
   "status": "ok",
   "by": "rules",
@@ -1462,6 +1468,18 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ Galaxy S25 FE ظرفیت 256 گیگابایت رم 8 گیگابایت (ویتنام) ا Samsung Galaxy S25 FE 256/8GB"
+ },
+ "5fd120df-b5fe-4755-baf0-46dbd07df50b": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "S25 FE with Vietnam variant matches the catalog; omitted 5G suffix is allowed and no specs contradict.",
+  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy S25 FE - ویتنام"
+ },
+ "bcc3c5ce-4c80-4fe1-8892-75d40c800376": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "Galaxy S25 FE with Vietnam variant matches the catalog; omitted 5G suffix is allowed and no specs contradict.",
+  "raw_title": "Samsung Galaxy S25 FE - سامسونگ گلکسی اس 25 اف ای (ویتنام)"
  },
  "2f8a1cfa-feb3-4679-ac32-5733589340aa": {
   "status": "ok",
@@ -2189,6 +2207,12 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی سامسونگ گلکسی S25FE | حافظه 256 رم 8 گیگابایت"
  },
+ "7cca5801-d17e-4892-a36c-dac2fc488697": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "S25 FE 5G with Vietnam variant exactly matches the catalog model and variant; no conflicting storage or RAM.",
+  "raw_title": "گوشی سامسونگ (ویتنام) S25 FE 5G"
+ },
  "148a5bcf-539f-47df-a5ee-c93efe67409e": {
   "status": "ok",
   "by": "rules",
@@ -2302,6 +2326,396 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "Galaxy S25 FE 256GB RAM 8GB Vietnam"
+ },
+ "7c558ebe-97c0-4d41-a359-289cd445d43b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت رم 12 گیگابایت تک سیمکارت - رجیستری گارانتی اصالت کالا"
+ },
+ "db7bc109-8993-4086-a44d-adee750ce1fa": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو ا Apple iPhone 17 Pro Max ZAA 256GB 12GB RAM Not Active"
+ },
+ "db828087-a444-49df-917a-b70cec9a4c86": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل iPhone 17 Promax (Not Active) | حافظه 256 گیگابایت (رجیسترشده)"
+ },
+ "2641b225-6876-49ad-883b-717900a0f7db": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ظرفیت 256 گیگابایت رم 12 گیگابایت | not Active | رجیستر شده | ZA/A"
+ },
+ "cfac37a8-3ee4-4aab-b601-2f060ae22484": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو"
+ },
+ "10a03c21-32eb-486f-be12-6daf91a8e7a2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 پرو مکس 5G ظرفیت 256 گیگابایت رم 12 گیگابایت تک‌سیم کارت فیزیکی نات اکتیو | ریجسترشده-باگارانتی ا Apple iPhone 17 Pro Max ZAA Single SIM + eSim Storage 256GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "38691062-0d53-4401-91a3-cc1ef9ecab6d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت رم 12 گیگابایت - Not Active رجیستر شده ا Apple iPhone 17 Pro Max ZA/A 256/12GB - Not Active"
+ },
+ "f95a917b-2e1a-4441-a22c-3da8a8e7331a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max 256GB ZA/A NOT ACTIVE"
+ },
+ "ad9735c5-9c43-4c5c-b0d1-fce0b98e4398": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس 256 گیگابایت رجیستر شده | iPhone 17 Pro Max 256GB ZA/A ( Not Active ) | پایتخت۱۳۶"
+ },
+ "f7f922b3-35ec-4d7a-b750-255e76817905": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت رم 12 گیگابایت - نات اکتیو/ رجیستر شده"
+ },
+ "8a6cba99-db5d-4ace-893e-19b39d441ea6": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iphone 17 Pro Max ZAA حافظه 256 گیگابایت تک سیم کارت (Not Active)"
+ },
+ "52a2f8de-aeb6-4965-b803-430e31b9c5de": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 پرو مکس ظرفیت 256 گیگابایت رم 12 گیگابایت - نان اکتیو | پارت نامبر ZA/A"
+ },
+ "18aad382-5db6-4a1a-bc72-16ba63ac4eda": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو - دارای 18 ماه گارانتی شرکتی و ریجستر شده"
+ },
+ "28d7418b-d678-4381-83f1-c95015593f2e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو - ریجستر شده - آبی تیره ا Apple iPhone 17 Pro Max ZAA Single SIM + eSim Storage 256GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "f6b87fcf-32af-47d9-a5d2-fb73d1858274": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت - نات اکتیو - رجیستر شده"
+ },
+ "de5161a2-8e3a-42a8-a120-4e7df3ad3ce5": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو - رجیستر"
+ },
+ "a0176868-20ac-41c9-a341-6c520b55bfb3": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۷ پرو مکس ZA/A با ظرفیت 12/256 گیگابایت - Not Active ا Apple iPhone 17 Pro Max 256/12GB ZA/A- Not Active"
+ },
+ "635d4847-7cdb-46fa-a170-f7c8707aa0c0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - شرکتی - نات اکتیو - ریجستری شده - - آبی تیره"
+ },
+ "22821d42-242b-449a-905f-3220ad533454": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ظرفیت 256 گیگابایت پارت نامبر ZA/A اکتیو نشده ا Apple iPhone 17 Pro Max 256GB ZA/A Not Active"
+ },
+ "8586f36b-45c9-4292-b556-f54ed894e43c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل آیفون 17 پرو مکس با ظرفیت 256 گیگابایت (پارت ZAA) - Not Active ا Apple IPhone 17 Pro Max 256GB ZAA Not Active Mobile Phone"
+ },
+ "a0ba92b7-e9b3-44fd-aa4d-ac050181618e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ظرفیت 256 گیگابایت رم 12 گیگابایت ا Not Active/ رجیستر شده با گارانتی شرکتی/ پارت نامبرZA/A"
+ },
+ "c419d294-ec7d-40d3-8fd6-b8d30a5bbaef": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو"
+ },
+ "a76e2d77-17fb-483b-9909-6422903abd4d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل Iphone 17 Pro Max (NotActive) ظرفیت 256 گیگابایت zaa گارانتی ۱۸ ماه شرکتی (Cosmic Orange -نارنجی کیهانی )"
+ },
+ "3df17e76-b5fe-431b-b854-fdb7b2302c74": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت رم 12 گیگابایت - Not Active رجیستر شده"
+ },
+ "29e49bd1-e5df-4a57-bc4f-aad8dd295327": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو ا Apple iPhone 17 Pro Max ZAA 256/12-NOT"
+ },
+ "b22d0a3f-8ac9-44b0-9b4b-342b92d57cdb": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو -با گارانتی 18 ماهه"
+ },
+ "2b7376b3-0f39-4b7b-87ab-2ebb13cb4978": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرومکس تک سیم کارت + eSim ظرفیت 256 - با رجیستر و گارانتی - نات اکتیو"
+ },
+ "01e693dc-828f-4917-b754-527f840888ca": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس حافظه 256 گیگابایت ZAA رجیستر شده گارانتی دار"
+ },
+ "0423d995-ded4-4f71-8d67-5e8452babc9c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZAA ظرفیت 256 گیگابایت رم 12 گیگابایت Not Active | رجیستر شده"
+ },
+ "0e23558f-928f-4778-9fa1-38b0d3e4b76f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 ProMax رنگ نارنجی (Cosmic Orange) حافظه 256 گیگ نات نات اکتیو ZA/A تک سیم کارت + eSim با گارانتی ۱۸ ماهه شرکتی رجیستر شده"
+ },
+ "ee8396c5-290c-4ca3-ad46-5a006f0b2f7e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 پرو مکس 5G ظرفیت 256 گیگابایت رم 12 گیگابایت تک‌سیم کارت فیزیکی نات اکتیو | ریجسترشده ا Apple iPhone 17 Pro Max Nano-SIM 256gb 12gb RAM, Not Active, Registered"
+ },
+ "ff43e873-cc09-4154-9465-8f796d8c7cb0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت - Not Active با کد رجیستری"
+ },
+ "80d9754a-6c6f-4b7a-87e5-93e9b7bff742": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو ا Apple iPhone 17 Pro Max ZAA Single SIM + eSim Storage 256GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "5b6deac1-cb0d-459c-87a6-b6872bf75900": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iphone 17 Pro Max ZAA آبی تیره 256GB- کد 12343249"
+ },
+ "c6c6b44d-af5f-4ed0-87b3-f7efd86adf0e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرومکس حافظه 256 گیگابایت (ZAA) Not Active رجیستر شده"
+ },
+ "8605fbd0-a74f-4924-9f48-7fed04d6ff59": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "اپل مدل iPhone 17 Pro Max ZAA (Not Active) حافظه 256 گیگ با گارانتی 18 ماهه شرکتی"
+ },
+ "66bb7a37-f89f-49a1-84df-29b27bdfdcd2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل iPhone 17 Pro Max (Not Active) | حافظه 256 گیگابایت با ریجستری و گارانتی 18 ماهه ZAA"
+ },
+ "bce3880c-c3de-4f95-a04c-e2f713c58749": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A Not Active (تک سیمکارت + eSIM) ظرفیت 256 گیگابایت و رم 12 گیگابایت ا Apple iPhone 17 Pro Max ZA/A Not Active Dual SIM 256 GB and 12GB Ram Mobile phone"
+ },
+ "340c2c89-eb9d-4dd3-a31c-7e0a014b46d0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس ظرفیت 256 گیگابایت تک سیم کارت | 18 ماه گارانتی | ریجستر | نات اکتیو | پارت ZA/A"
+ },
+ "51b1214e-bd22-43a2-9f80-656ab548cc8c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 256 گیگابایت نات اکتیو رجیستر شده - ZA/A / سورمه ای / 18 ماه گارانتی شرکتی ا Apple iPhone 17 Pro Max Not Active 256 GB Mobile Phone"
+ },
+ "188806c8-1234-4c57-af7b-301b6858bf9d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 پرو مکس نات اکتیو ZA/A تک سیم کارت ظرفیت 256 گیگابایت رم 12 گیگابایت ا Apple iPhone 17 Pro Max ZA/A Single SIM 256GB/12GB Not Active"
+ },
+ "377c3b1d-8fa9-4709-915b-a381fd235490": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرومکس حافظه 256 گیگابایت و رم 12 گیگابایت سنگاپور نات اکتیو شرکتی iPhone 17 Pro Max 256Gb ZAA"
+ },
+ "0888edbb-c523-42fe-8851-65dae7b36371": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "موبایل اپل iPhone 17 Pro Max ZA/A تک سیم کارت + Esim ظرفیت 256 گیگابایت رم 12 گیگابایت - Not Active ا -Apple iPhone 17 Pro Max 256GB/12GB - Not Active"
+ },
+ "072961b4-8608-464a-a996-bc6518ea1b39": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو پلمپ - ریجستر - آبی تیره ا Apple iPhone 17 Pro Max ZAA Single SIM + eSim Storage 256GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "282ccd31-db3c-4d59-8813-68f7fc4e7e38": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max za تک سیم کارت + eSim ظرفیت 256 گیگابایت رم 12 گیگابایت نات اکتیو ا Apple iPhone 17 Pro Max Single SIM + eSim za Dual SIM 256GB And RAM 12GB Mobile Phone Not Active"
+ },
+ "8b119d48-f3e9-4a81-9312-0437134c522e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل IPHONE 17 PRO MAX با حافظه ی 256 گیگابایت و ظرفیت رم 12 گیگابایت - نات اکتیو رجیستر شده ابی"
+ },
+ "8640d457-c807-4d9b-8993-ca9568ba7e77": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max 2025 ظرفیت 256GB - رجیستر شده نات اکتیو"
+ },
+ "a0b38de4-38c2-4b70-a0dc-142f551f81b4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA 256 گیگابایت و رم 12 گیگابایت - نارنجی ا Apple iPhone 17 Pro Max ZAA 256GB Storage / 12GB RAM Smartphone"
+ },
+ "82629350-1d8e-4a82-af33-856be9bb65db": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون مدل iPhone 17 Pro Max (Not Active)-ZAA ظرفیت 256 گیگابایت"
+ },
+ "ce1f3c8b-3341-468b-ba47-4739a7f5d124": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس حافظه 256 گیگابایت ZA/A نات اکتیو با ریجستر"
+ },
+ "fc9f586f-85ba-44af-b851-96e9c827998c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس ظرفیت 256 گیگابایت ZA/A نات اکتیو، رجیستر شده"
+ },
+ "769e3d02-2514-4d2a-a709-66f7f227692f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس ظرفیت 256 گیگابایت - پارت ZA - تک سیم کارت + eSIM (نات اکتیو)"
+ },
+ "93ac2646-01c9-4fad-be27-46098daec11d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 256 گیگابایت رم 12 گیگابایت | not Active | رجیستر شده"
+ },
+ "c5a43796-444d-4052-b965-34409a6c18d0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "اپل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگ رم 12 گیگ نات اکتیو - به همراه کد رجیستری ا Apple iPhone 17 Pro Max ZAA Single SIM + eSim Storage 256GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "809a623d-4f52-474e-a1b5-95d9df03bc56": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت | نات اکتیو | گارانتی و رجیستر شرکتی"
+ },
+ "b1e79070-b796-4dc2-90f7-03a53916f632": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس 256 گیگابایت آبی ا iPhone 17 Pro Max 256GB Deep Blue"
+ },
+ "6aca8924-d379-4718-b549-b517dcf224ac": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 256 گیگابایت نات اکتیو شرکتی"
+ },
+ "dae6374e-61bb-4468-a3b9-9ea8ac77b0fc": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA با 12 گیگابایت رم ظرفیت 256 گیگابایت - نات اکتیو - با گارانتی شرکتی"
+ },
+ "b70600a4-c659-4f04-b1e4-506fcb958bd2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو - دارای 18 ماه گارانتی شرکتی و ریجستر شده"
+ },
+ "73fde9b3-7560-4ada-ae6e-8c98986746f8": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ظرفیت 256 گیگابایت رم 12 گیگابایت - Not Active - ریجستر شده"
+ },
+ "b5ba33be-d9d4-421c-9ec8-75c4a8327a58": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل آیفون 17 پرو مکس 256 گیگابایت پارت نامبر ZA/A نات اکتیو رجیستر شده"
+ },
+ "40dd6d18-3c49-4bfe-ba53-6f34f50a5c29": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZAA تک سیم‌کارت + eSIM ظرفیت 256 گیگابایت رم 12 گیگابایت نات اکتیو، رجیستر شده با گارانتی - نارنجی ا Apple iPhone 17 Pro Max ZAA Single SIM + eSIM 256GB 12GB RAM Not Active, Registered with Warranty"
+ },
+ "bf504c1e-692b-414b-af0a-c7dab0738011": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA حافظه 256 رم 12با ریجستری و گارانتی شرکتی"
+ },
+ "251b4ccf-984c-409e-a381-2635006e0d36": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس ظرفیت ۲۵۶ گیگ - ZA - تک سیم کارت + eSIM (نات اکتیو) ریجستر شده"
+ },
+ "d039be65-8c98-45f4-a1e7-b43bcf83842c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل آیفون 17 پرو مکس ظرفیت 256 گیگابایت رم 12 گیگابایت-نات اکتیو"
  },
  "7a26c294-3b4e-43bd-9db8-a936e6e28dc3": {
   "status": "ok",
@@ -2656,6 +3070,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گلوبال Redmi15c/8/256"
+ },
+ "daff4fab-50e6-44d5-bf63-218f035f69b7": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "Title matches brand and model (Xiaomi Redmi 15C) and does not mention any storage, RAM, or variant that contradicts the catalog.",
+  "raw_title": "گوشی شیائومی Redmi 15C"
  },
  "ad2621f6-a51f-4ce4-8cf2-0c055b00c418": {
   "status": "ok",
@@ -4025,6 +4445,12 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی سامسونگ A57 5G ویتنام حافظه 256 رم 8 گیگابایت"
  },
+ "e24197bc-503e-4371-8a30-0c74608fa7e8": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان برند سامسونگ و مدل Galaxy A57 را ذکر کرده است؛ پسوند 5G در عنوان نیامده اما هیچ نشانه‌ای از نسخه 4G یا مدل دیگر وجود ندارد و حافظه/رم نیز خلاف مشخصات کاتالوگ نیست.",
+  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A57 - ویتنام"
+ },
  "edccb76f-4acf-4866-90b9-316accd7c8f4": {
   "status": "ok",
   "by": "rules",
@@ -4132,6 +4558,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A57 5G دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت ا Samsung Galaxy A57 5G Dual SIM 256GB Storage And 8GB Ram Mobile Phone"
+ },
+ "d03c89cd-1180-467e-9cbe-e49312f6ece7": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان برند سامسونگ و مدل Galaxy A57 5G را دارد و حافظه یا رم متناقضی با مشخصات کاتالوگ ذکر نشده است.",
+  "raw_title": "Samsung Galaxy A57 5G - سامسونگ گلکسی A57 (ویتنام)"
  },
  "d6c90514-dc1b-4850-85da-826d69d9eed5": {
   "status": "ok",
@@ -4997,6 +5429,12 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A56 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - ویتنام"
  },
+ "fa125658-6ddd-4cfe-a8de-77420f0578a1": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان Samsung Galaxy A56 5G را ذکر کرده و هیچ مشخصه مخالفی درباره حافظه، رم یا نسخه شبکه ندارد.",
+  "raw_title": "گوشی سامسونگ Galaxy a56 5G ا سامسونگ | سامسونگ Galaxy a56 5G"
+ },
  "0a1a4656-9af9-441f-b36e-e24ec78a230e": {
   "status": "ok",
   "by": "rules",
@@ -5272,6 +5710,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی سامسونگ Galaxy A56 - رم 8 حافظه 256 ا Galaxy A56 - 8G 256G"
+ },
+ "504e1d47-3d01-4d5f-9929-894c39399b45": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان Galaxy A56 را ذکر کرده؛ نبودن پسوند 5G و اشاره به ویتنام نشانه نسخه متفاوت نیست و حافظه یا رم مخالفی هم ذکر نشده است.",
+  "raw_title": "Samsung Galaxy A56 - سامسونگ گلکسی A56 (ویتنام)"
  },
  "b63a7953-7335-4b1b-8d08-648e684ca0bf": {
   "status": "ok",
@@ -5842,6 +6286,480 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A56 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - ویتنام"
+ },
+ "65cc33dc-7149-4be9-9501-73787c636a08": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 ظرفیت 256 گیگابایت - CH - دو سیم کارت (نات اکتیو) ریجستر نشده"
+ },
+ "3a26b5a0-79bd-4487-8927-9e90d863aacd": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 حافظه 256 گیگابایت نات اکتیو"
+ },
+ "8355cfdc-1662-4fa5-8e6c-02da16270375": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH/A با ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "977f6d38-4128-49ae-838c-4f454b264ba7": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CHA دو سیم کارت ظرفیت 256 گیگابایت بدون رجیستر نات اکتیو"
+ },
+ "667f2541-ff84-4483-b167-7b052c471fa9": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 حافظه 256 گیگابایت نات اکتیو CH (بدون رجیستری) ا iPhone 17 Dual Sim Not Active 256 GB CH"
+ },
+ "4eb40673-eceb-4d3e-91bc-b365f85d3a15": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 نرمال | iPhone 17 Normal حافظه 256 گیگابایت دو سیمکارت CHA آکبند نات اکتیو (بدون ریجستری) - رنگ: سبز"
+ },
+ "181f90ce-8390-45bf-8119-702b6c7325ab": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت رم 8 گیگابایت &#8211; نات اکتیو/ نات رجیستر"
+ },
+ "d41d4089-162b-49ad-bc8b-1a670663c156": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "9c071d86-c08e-4f93-a769-261ed09d3a89": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت نات اکتیو ا Apple iPhone 17 Not Active Dual SIM 256GB 8GB RAM Part Number CHA"
+ },
+ "b4090582-0d7a-4434-8947-17c14080da50": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 ظرفیت 256 گیگابایت رم 8 گیگابایت - نان اکتیو | پارت نامبر CH/A - رجیستر شده"
+ },
+ "17853aba-bf73-47f8-9ff2-30b52e8ae490": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو-با ریجستر و گارانتی ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "8c90ff02-180c-4e43-a377-cf86cbb10fee": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مد‌ل iPhone 17 CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active رجیستر شده ا Apple iPhone 17 256/8GB CH/A - Not Active"
+ },
+ "c01d8339-f58f-4e9d-98d1-8c8057c8cefc": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت رم 8 گیگابایت - نات اکتیو/ رجیستر شده"
+ },
+ "d5dae3ce-39fb-45af-9ae9-af85db60c234": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH (نات اکتیو) دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - شرکتی با کد رجیستری"
+ },
+ "95534184-74f9-4455-8eea-5b25a3959bc2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 256GB CH NOT ACTIVE"
+ },
+ "d70fd889-19fe-44c2-bc80-7300322a2dd5": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت ا not active پارت نامبر CH/A رجیستر شده"
+ },
+ "a6f48905-0968-41dd-a1af-001277c96427": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH |دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو"
+ },
+ "f594f981-817a-439f-885b-b8d1ea9af29c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "قیمت و خرید آیفون 17 256 گیگابایت دو سیم کارت فیزیکی شرکتی | iPhone 17 256GB CH/A ( Not Active ) | پایتخت136"
+ },
+ "f4daae53-a1a5-4e3a-8d7b-206512572837": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH/A با 256 گیگابایت و رم 8 گیگابایت (Not Active) ا Apple iPhone 17 256GB 8GB RAM"
+ },
+ "bc54bedd-f9bb-4fa2-a473-90004cc7a8cb": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 CH/A ظرفیت 256 گیگابایت - نات اکتیو - رجیستر شده"
+ },
+ "55d21485-b4ac-4260-88a4-b37e44205e68": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو"
+ },
+ "532fc4af-a4a0-49fe-89aa-37b224c3c8f7": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۷ CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active ا Apple iPhone 17 256/8GB CH/A - Not Active"
+ },
+ "899d898e-39ff-4509-b40b-9b548cda0b2c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو - دارای 18 ماه گارانتی شرکتی و ریجستر شده"
+ },
+ "c9880378-acd9-4ba7-93a5-2f7c3f29dbbf": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مد‌ل iPhone 17 CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active رجیستر شده"
+ },
+ "59c14956-e3f1-407d-baa5-34d856c542da": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو ا Apple iPhone 17 CH 256/8-NOT"
+ },
+ "b647dcfe-04d1-4372-97b3-7d088ac0fcca": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو ا Apple iPhone 17 CH Dual SIM 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "ec69e0b7-d46d-4686-a610-833ff68aee52": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH/A با 256 گیگابایت حافظه و 8 گیگ رم دو سیمکارت (Not Active)"
+ },
+ "8c37282d-7378-4da5-b44f-862d1ef84a5e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل مدل آیفون iPhone 17 ظرفیت 256 گیگابایت"
+ },
+ "c6a74b59-37fd-4133-acaf-cbeb0b1550ef": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "7de29f41-3529-4abe-a727-bfc88f058446": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 5G ظرفیت 256 گیگابایت رم 8 گیگابایت دو سیم‌کارت‎‎‎‎‎‎‎ فیزیکی نات اکتیو | ریجسترشده ا Apple iPhone 17 5G Mobile Phone, 256GB Storage, 8GB RAM, Dual Physical SIM, Not Activated, Registered"
+ },
+ "3def29ae-3e00-4d49-98c3-be2cda763e3b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو / ریجستر شده - مشکی"
+ },
+ "666e33c3-29a6-4250-bd8e-1e13ecb5796f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 5G CH ظرفیت 256 گیگابایت رم 8 گیگابایت همراه با کد رجیستری - نات اکتیو"
+ },
+ "d789ef97-ddb6-42f7-864a-d4ee9a2864f1": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو - ریجستر شده - بنفش ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "32876fd3-f677-499e-a662-91f5aea70f02": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 ظرفیت 256 گیگابایت دوسیم سیم کارت | 18 ماه گارانتی | ریجستر | نات اکتیو | پارت cha"
+ },
+ "7b0743a7-b25e-45e2-95ef-e9e6d4ce40f4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون ۱۷ ظرفیت ۲۵۶ گیگابایت رم ۸ گیگابایت CH/A نات اکتیو با کد رجیستر"
+ },
+ "10dd07d0-b647-4082-8a24-32eb2e7b9875": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 CH/A Not Active دو سیم‌ کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت ا Apple iPhone 17 CH/A Not Active Dual SIM 256GB and 8GB Ram Mobile phone"
+ },
+ "74b98580-da57-4150-8942-61b2181f1a84": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 ظرفیت 256 گیگابایت رم 8 گیگابایت - نات اکتیو | پارت نامبر CH/A"
+ },
+ "ac4b5640-71f4-4afb-aee1-b9f8282acaba": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 نات اکتیو CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت ا Apple iPhone 17 CH/A 256GB/8GB Not Active"
+ },
+ "95b577ec-03dd-4057-95a4-ba81354c816d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو- با گارانتی 18 ماهه"
+ },
+ "c0f9b10a-89ad-4375-9f64-a44da47afd89": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 2025 ظرفیت 256 گیگابایت رجیستر شده"
+ },
+ "990a293c-2c8a-4491-a191-2046f3a733b0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل آیفون 17 با ظرفیت 256 گیگابایت رجیستر شده (پارت CHA) - Not Active ا Apple IPhone 17 256GB Not Active Mobile Phone"
+ },
+ "ea0b1aca-01ed-42db-8253-c4f33f4e12bf": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH با 8 گیگابایت رم ظرفیت 256 گیگابایت - نات اکتیو - با گارانتی شرکتی"
+ },
+ "00fd560b-e684-45b0-ae37-fc1e8fca684e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 رنگ سبز (Sage) حافظه 256 گیگ نات اکتیو دو سیم کارت CH/A با گارانتی ۱۸ ماهه شرکتی"
+ },
+ "80691ff6-541c-4273-ad15-e6693eaa525b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "اپل مدل iPhone 17 CHA (Not Active) حافظه 256 گیگ با گارانتی 18 ماهه شرکتی"
+ },
+ "95df0044-c539-4238-9228-c5307e91cb09": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت Not Active | رجیستر شده"
+ },
+ "641bd546-745e-467c-a99f-a73d2095918f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل دو سیم iPhone 17 (Not Active) | حافظه 256 گیگابایت CH/A با ریجستری گارانتی 18 ماهه شرکتی"
+ },
+ "f42ba53d-f518-4d4c-9ae3-ea8b23cb2a3c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 اپل حافظه 256 گیگابایت | نات اکتیو و رجیستر شده ا Apple iPhone 17 8GB-256GB"
+ },
+ "e9bca9f3-ab36-4acd-b3ec-103f22332444": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 نرمال حافظه 256 گیگابایت (CHA) Not Active رجیستر شده"
+ },
+ "f77b72e0-8c0d-462c-a077-4aa19cf3a9aa": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۷ | iPhone 17 - ظرفیت ۲۵۶ گیگابایت رنگ آبی - گارانتی ۱۸ ماهه شرکتی - نات اکتیو"
+ },
+ "b9c36186-d134-4f6f-9f62-c32dd3f5f207": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Not Active دوسیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت"
+ },
+ "abdd5f62-ff58-4a3b-8d3d-2653caa7e419": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "موبایل اپل مدل iPhone 17 ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active-پارت نامبر CH ا Apple iPhone 17 256/8GB - Not Active"
+ },
+ "477fa042-bf74-4fd2-a4f8-e722db4b2496": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مد‌ل iPhone 17 CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active رجیستر شده - مشکی ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "59c12b48-f174-4c62-9afb-afde857b87f2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مد‌ل iPhone 17 CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active رجیستر شده"
+ },
+ "2f78b75a-0ef1-488d-b919-55eb496c3508": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 حافظه 256 گیگابایت و رم 8 (CH/A - Not Active) ا Apple IPhone 17 8GB 256GB 2Sim"
+ },
+ "f97537f2-4d40-438e-82b7-c6476918312f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 حافظه 256 گیگابایت و رم 8 (CH/A - Not Active)"
+ },
+ "ceea03b8-fe35-45ce-8841-24fa3b1620ef": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 حافظه 256 گیگابایت رجیستر شده دو سیم کارت CHA نات اکتیو"
+ },
+ "04015f58-a027-4ce5-ab35-4fe0c2297d8e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو - دارای 18 ماه گارانتی شرکتی و ریجستر شده"
+ },
+ "92ca4992-baa3-4cbc-af57-91bcc31feb12": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 نرمال ظرفیت 256 گیگابایت CH/A نات اکتیو، رجیستر شده"
+ },
+ "8eecd82f-95bd-4b15-9f8f-ecb6a46c9cc8": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 ظرفیت 256 گیگابایت - CH - دو سیم کارت (نات اکتیو)"
+ },
+ "bb72583a-ce91-49b6-bc4a-069a7ca81573": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو - پلمپ - ریجستر - بنفش ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated - Rigestered"
+ },
+ "ef6a1ff8-5380-4c72-a6a4-b270ff64b706": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CHA Not Active دو سیم کارت حافظه ۲۵۶ گیگابایت رنگ سفید - White - با گارانتی رسمی شرکتی ۱۸ ماهه و کد رجیستری"
+ },
+ "058c1b77-189d-429e-949b-b4ed8e9a0a8e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iphone 17 CH/A حافظه 256 گیگابایت (Not Active)"
+ },
+ "b74167a4-34e7-4cd1-8a9e-12f3f197d578": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت رم 8 گیگابایت - نات اکتیو/ رجیستر شده"
+ },
+ "2b970070-acf5-4041-bd9c-a00c3ae62f7e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 | حافظه 256 گیگابایت دو سیم‌کارت نات اکتیو رجیسترشده - Ch/a / سفید / 18 ماه گارانتی شرکتی ا Apple iPhone 17 CH/A Dual SIM 256GB, 8GB Ram Mobile Phone"
+ },
+ "4e2948d6-d1d4-42fa-9d11-62919cb2545b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 حافظه 256 گیگابایت دو سیمکارت نات اکتیو (رجیستر شده) ا Apple iPhone 17 256GB 2sim (Not Active)"
+ },
+ "3c9cbc16-8e46-4ee3-8e36-5285b7065843": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "موبایل اپل مدل iPhone 17 CH/A دو سیم کارت ظرفیت 256 رم 8 گیگابایت | Not Active | رجیستر شده"
+ },
+ "0f9e876c-ad43-410c-914a-f168d2309d02": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل iPhone 17 (Not Active) | حافظه 256 گیگابایت همراه با کد رجیستری"
+ },
+ "720944ca-84b2-489e-abe2-b64a27c36e06": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 حافظه 256 گیگابایت CH/A نات اکتیو ریجستر شده"
+ },
+ "bb18f784-5d7a-425f-ae28-b69969b94cbe": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت نات اکتیو"
+ },
+ "a262f9b1-813f-4253-b7d1-9d4b2543b92b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH ظرفیت ۲۵۶ گیگ با کد رجیستری"
+ },
+ "78218325-b330-404c-a48e-a199691d9d09": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 17 5G ظرفیت 256 گیگابایت رم 8 گیگابایت دو سیمکارت فیزیکی نات اکتیو ریجسترشده - 18 ماهه شرکتی / بنفش کمرنگ ا Apple iPhone 17 5G Mobile Phone, 256GB Storage, 8GB RAM, Dual Physical SIM, Not Activated, Registered"
+ },
+ "64647895-71a8-4848-9e1b-f7ab5f2ce1c7": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل iPhone 17 دو سیم کارت حافظه ۲۵۶ گیگابایت ا iPhone 17 Dual Sim 256GB NotActive"
+ },
+ "d05ea400-1166-492b-9e42-53b81b4efd33": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH/A ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Active رجیستر شده"
+ },
+ "0cca6ef0-2855-4f32-83e2-e6648dd6a545": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 CH دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - نات اکتیو - به همراه کد رجیستری ا Apple iPhone 17 CH Dual SIM Storage 256GB And RAM 8GB Mobile Phone - Not Activated"
+ },
+ "bdce21c1-2abd-4728-b7e0-3f54b09638b4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 CH دو سیم‌کارت ظرفیت 256 گیگابایت رم 8 گیگابایت نات اکتیو، رجیستر شده با گارانتی - سبز ا Apple iPhone 17 CH Dual SIM 256GB 8GB RAM Not Active, Registered with Warranty"
+ },
+ "90701806-6f0c-49fc-93f5-75a1d97eb23f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 ظرفیت 256 گیگابایت - CH - دو سیم کارت (نات اکتیو) ریجستر شده"
+ },
+ "9b9f7e2e-7c98-4439-92e8-019108d71e51": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 | حافظه 256 گیگابایت دو سیم‌کارت نات اکتیو (رجیستر شده) گارانتی شرکتی"
+ },
+ "83049b17-5d75-4a81-a3b4-c392f475e9e8": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 cha ظرفیت 256 گیگابایت رم 8 گیگابایت - Not Activeگارانتی 18 ماهه"
+ },
+ "0b01b1a1-384c-413d-b86d-96530faeee83": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل آیفون 17 ظرفیت 256 گیگابایت رم 8 گیگابایت-نات اکتیو رجیستر شده"
  },
  "9ca5af72-8539-4bed-afc6-df2b96db120b": {
   "status": "ok",
@@ -8303,6 +9221,12 @@
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G SM-A176 ظرفیت 128Gb رم 4Gb (ویتنام)"
  },
+ "89ab3c65-33af-49ad-ae04-31fb8b8e0bd4": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان برند سامسونگ و مدل Galaxy A17 را ذکر کرده است؛ نبود پسوند 4G/5G یا ظرفیت و رم در عنوان مطابق با قاعده باعث تفاوت محصول نمی‌شود و نشانه‌ای از نسخه دیگر یا مغایرت با مشخصات کاتالوگ وجود ندارد.",
+  "raw_title": "ٍSamsung Galaxy A17 - سامسونگ گلکسی A17"
+ },
  "3f509255-4851-44dc-b34d-f773532b3f80": {
   "status": "ok",
   "by": "rules",
@@ -8488,6 +9412,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی سامسونگ A17 | حافظه 128 رم 4 گیگابایت"
+ },
+ "5ea03fc9-895c-45a7-b81e-78f25a1943ae": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان سامسونگ Galaxy A17 4G را ذکر کرده که با برند و مدل کاتالوگ مطابقت دارد؛ حافظه و رم ذکر نشده و منافاتی با ظرفیت 128GB و رم 4GB کاتالوگ ندارد.",
+  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G - ویتنام"
  },
  "5be230eb-853a-48ff-bc6d-8c6a58588c66": {
   "status": "ok",
@@ -9671,6 +10601,12 @@
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل شیائومی مدل Poco C71 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت"
  },
+ "581bce22-7019-4434-b062-3fe5e7e64cc2": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان مدل POCO C71 را دارد و اشاره به 4G با کاتالوگ (بدون تناقض با نسل شبکه، حافظه یا رم) مغایرتی ندارد؛ همچنین نشانه‌ای از دست‌دوم/رفوربیش/نمایشی بودن در آن نیست.",
+  "raw_title": "گوشی پوکو (POCO) مدل POCO C71 4G شرکتی با گارانتی ۱۸ ماهه"
+ },
  "acff5e81-6e4e-4e54-9c33-9b0900d31c28": {
   "status": "ok",
   "by": "rules",
@@ -10540,6 +11476,30 @@
   "by": "rules",
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل Xiaomi مدل (Poco C71 (RAM 4 ظرفیت 128GB - طلایی"
+ },
+ "7ca2c721-b2a5-4f9c-ab9e-a51eb99d6157": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی اپل دو سیم iPhone 17 Pro Max (Not Active) | حافظه 512 گیگابایت (نارنجی) با رجیستری"
+ },
+ "302d5bff-553d-490e-8968-35605aeaaa36": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی اپل iPhone 17 Pro Max ظرفیت 512 گیگابایت | نات اکتیو"
+ },
+ "98bbf630-12e2-4d43-ad61-a943ac2d935f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۷پرو مکس | iPhone 17 Pro Max - ظرفیت ۵۱۲ گیگابایت رنگ نارنجی - گارانتی ۱۸ ماهه شرکتی - دارای کد رجیستری - نات اکتیو"
+ },
+ "516baad0-d57e-4261-bfe1-d5961b921220": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس ظرفیت 512 گیگابایت نات اکتیو همراه با رجیستر"
  },
  "430e3792-2cba-493b-b856-865f11bea80a": {
   "status": "ok",
@@ -13295,6 +14255,126 @@
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل Samsung مدل Galaxy A07 (RAM 4) ظرفیت 128GB - بنفش"
  },
+ "84fef8f9-9130-4218-8b50-f70f5ff5d307": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو| حافظه 256 گیگابایت نات اکتیو بدون ریجستر"
+ },
+ "f2e24888-2c6f-4bd7-bb80-ef011e699cee": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو | حافظه 256 گیگابایت نات اکتیو ZAA (بدون رجیستری) ا iPhone 17Pro Zaa 256 Not Active"
+ },
+ "141dbf5b-ea8c-48a1-9fd4-3acc30090b6b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro CH/A با ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "08e7ce7e-36de-4712-9a1f-0ff650678fea": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZA/A با ظرفیت 512 گیگابایت و رم 12 گیگابایت (Not Active) ا iphone 17 pro max 512GB 12GB RAM"
+ },
+ "6ac026d4-df8a-46aa-99c3-a57e78caf664": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "خیلی ارزان‌تر از بقیه و رجیستر بودنش را نگفته؛ احتمالاً بدون رجیستر",
+  "raw_title": "گوشی آیفون 17 پرو مکس حافظه 512 گیگابایت نات اکتیو"
+ },
+ "263281ad-0e08-4d5f-9a52-00000a8b927b": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 512 گیگابایت یک سیم‌کارت نات اکتیو ZA/A (بدون رجیستری) ا iPhone 17 ProMax ZA/A 512G NotActive"
+ },
+ "e109f4f4-035d-4fee-a49e-0ea977893a49": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس حافظه 512 گیگابایت تک سیمکارت نات اکتیو (رجیستر شده) ا Apple iPhone 17 Pro Max 512GB 1Sim (Not Active)"
+ },
+ "702d39bc-42c6-4223-bbe0-b0bb379e6e31": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 512 گیگابایت نات اکتیو همراه با کد رجیستری"
+ },
+ "6b6f1dc8-2a96-4698-80bc-fee015e99d08": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی اپل iPhone 17 Pro Max (Not Active) | حافظه 512 گیگابایت تک سیم کارت ZAA (رجیستر شده)"
+ },
+ "9314eeb0-555e-48a1-ac46-1ed49e47fda3": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس 512 گیگابایت رجیستر شده | iPhone 17 Pro Max 512GB ZA/A ( Not Active ) | پایتخت۱۳۶"
+ },
+ "1bc44da2-e764-402e-b444-79bc4f9132d8": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A ظرفیت 512 گیگابایت رم 12 گیگابایت تک سیم کارت فیزیکی - Not Active - رجستری گارانتی اصالت کالا"
+ },
+ "60e818db-fba3-413a-86fa-8bf45d97df06": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ظرفیت 512 گیگابایت رم 12 گیگابایت - نات اکتیو/ رجیستر شده"
+ },
+ "09cd0d7f-be82-40e7-ba6e-236591002d95": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس ظرفیت 512 گیگابایت تک سیم کارت با 18 ماه گارانتی | ریجستر | نات اکتیو | پارت zaa"
+ },
+ "e29d585f-ce5c-43ab-8671-0e1e7c3a101a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max 2025 ظرفیت 512GB - رجیستر شده نات اکتیو"
+ },
+ "76f25b1a-4861-48eb-9186-a22527566d71": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 512 گیگابایت و رم 12 گیگابایت - نات اکتیو ا Apple iPhone 17 Pro Max ZAA Single Sim + eSim Storage 512GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "b99c11da-3838-4337-8a65-4793e3236e66": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZA/A با ظرفیت 512 گیگابایت و رم 12 گیگابایت (Not Active)"
+ },
+ "547607bf-7cfc-41ac-a0c4-2c3481ea54a6": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZA/A Not Active (تک سیمکارت + eSIM) ظرفیت 512 گیگابایت و رم 12 گیگابایت ا Apple iPhone 17 Pro Max ZA/A Not Active Dual SIM 512GB and 12GB Ram Mobile phone"
+ },
+ "99840587-e6f4-4aa5-bc67-88fe54e459b0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 512 گیگابایت و رم 12 گیگابایت - نات اکتیو پلمپ - ریجستر - نارنجی ا Apple iPhone 17 Pro Max ZAA Single SIM + eSim Storage 512 GB And RAM 12GB Mobile Phone - Not Activated"
+ },
+ "971523de-a2cc-47bf-b3dc-d22064784302": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "آیفون 17 پرومکس حافظه 512 گیگابایت (ZAA) Not Active رجیستر شده"
+ },
+ "0537e5bb-5a8f-4d84-9fca-1c4dbeed6519": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA تک سیم کارت + eSim ظرفیت 512 گیگابایت و رم 12 گیگابایت - نات اکتیو ا Apple iPhone 17 Pro Max ZAA Single Sim + eSim Storage 512GB And RAM 12GB Mobile Phone - Not Activated"
+ },
  "63fe2482-147e-4c8c-b2df-f79e74bcfb1a": {
   "status": "ok",
   "by": "rules",
@@ -14351,6 +15431,438 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی شیائومی Redmi Note 15 | حافظه 256 رم 8 گیگابایت"
  },
+ "71389f08-6994-469b-adaa-3d60289e3e8a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس حافظه 256 گیگابایت ZAA نات اکتیو"
+ },
+ "5cb7d695-f9b3-4376-bc58-3e0bda0fb65b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 256 گیگابایت یک سیم‌کارت نات اکتیو ZA/A (بدون رجیستری) ا iPhone 17 ProMax ZA/A 256G NotActive"
+ },
+ "ecc0edaa-61c4-4b99-bfde-0684b1ff9543": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس حافظه 256 گیگابایت تک سیمکارت نات اکتیو (بدون رجیستر) ا Apple iPhone 17 Pro Max 256GB 1Sim (Not Active)"
+ },
+ "72e92e1e-6993-494a-b9cd-1a8554218da3": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرومکس | حافظه 256 گیگابایت نات اکتیو بدون ریجستر"
+ },
+ "e3457051-8163-46e2-8f4c-1b860ea16fb0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 256 گیگابایت نات اکتیو بدون رجیستر"
+ },
+ "75c29fcd-d784-4ad8-b530-396d79ba7597": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس حافظه 256 گیگابایت ZA/A نات اکتیو بدون رجیستر"
+ },
+ "cd649b71-d703-4c90-b824-3b6371d043b8": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس | iPhone 17 Pro Max حافظه 256 گیگابایت تک سیمکارت ZAA آکبند نات اکتیو (بدون ریجستری) - رنگ: نارنجی"
+ },
+ "df977627-e1de-4972-b42e-21c1a19f07dd": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max 256GB یک سیم کارت بدون رجیستر (نات اکتیو)"
+ },
+ "102df32c-60cc-471b-97d9-a9d64d5b0dcd": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max ZAA تک سیم‌کارت + eSIM ظرفیت 256 گیگابایت رم 12 گیگابایت نات اکتیو، بدون ریجستر - سورمه ای ا Apple iPhone 17 Pro Max ZAA (Single SIM + eSIM), 256GB Storage, 12GB RAM - Not Activated, Unregistered"
+ },
+ "29149b55-582a-42ed-9992-2b90e8b6e986": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZA/A با 12 گیگابایت رم ظرفیت 256 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "b3cd192b-81c6-46a2-ac6f-b889298b4ef5": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 Pro Max حافظه 256 گیگابایت نات اکتیو ZAA - بدون رجیستر"
+ },
+ "4e510a98-6181-4d2d-9d13-e5d183124154": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro رنگ زرشکی (Burgundy) حافظه ۲۵۶ گیگ نات اکتیو ZA/A تک سیم کارت + eSim بدون گارانتی و رجیستری"
+ },
+ "8dbc79a9-336d-4828-8c8b-dbc8a2bb485d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو ZAA حافظه 256 گیگابایت نات اکتیو - (بدون رجیستر)"
+ },
+ "c225bd77-7997-4326-ac78-11cebbcfbf1f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو حافظه 256 گیگابایت بدون رجیستر نات اکتیو"
+ },
+ "557acbfb-59dc-499e-adfa-0454ec506e6b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرو حافظه 256 گیگابایت نات اکتیو iPhone 18 Pro ZA/A ( بدون رجیستر ) ا Apple iPhone 18 Pro 256GB ZA/A Not Activated"
+ },
+ "f7f0cd60-8593-4c9f-9562-742c4450734b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro ZA/A با 12 گیگابایت رم ظرفیت 256 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "73bdf432-a2cb-45b8-915b-12c1677bc298": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو | حافظه 256 گیگابایت یک سیم‌کارت نات اکتیو ZA/A (بدون رجیستری) ا iPhone 18 Pro ZA/A 256 NotActive"
+ },
+ "636a0b57-0d66-4b47-ad52-06859714ecfa": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل آیفون 18 پرو ظرفیت 256 گیگابایت Apple iPhone 18 Pro یک سیم کارت فیزیکی + eSIM بدون رجیستر (Not Active"
+ },
+ "be08b21d-3e1c-42d7-a0b2-e3e3ae1847cd": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرو iPhone 18 Pro | حافظه 256 گیگابایت تک سیمکارت ZAA آکبند نات اکتیو (بدون ریجستری) - رنگ: سیلور"
+ },
+ "fb72c6d1-9f4c-4063-8209-e723a67dabb2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro ZA/A (Not Active) دو سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو - زرشکی _ بدون ریجستر"
+ },
+ "71a8517b-fd57-4877-85ac-a46dc1765df6": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو حافظه 256 گیگابایت ZAA نات اکتیو (بدون رجیستر)"
+ },
+ "f3085d7c-a7d5-49a8-b080-b58fb193db44": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت رم 12 گیگابایت - نات اکتیو/ نات رجیستر"
+ },
+ "fcfdebc0-3211-4494-a766-e07d87756a7d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرو ظرفیت 256 گیگابایت تک سیم کارت | بدون ریجستر | نات | پارت zaa"
+ },
+ "b87b7783-0006-4aa6-b135-3fbbfe1e3149": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Zaa تک سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو - بدون ریجستر - سفید ا Apple iPhone 18 Pro (ZAA) - Single SIM, 256GB Storage, 12GB RAM - Not Activated / Unregistered"
+ },
+ "5490f231-7f95-4705-8d00-16eb07894027": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو حافظه 256 گیگابایت تک سیمکارت نات اکتیو (بدون رجیستر) ا Apple iPhone 18 Pro 256GB 1Sim (Not Active)"
+ },
+ "c03ac5a8-b10b-43d9-8833-7dc19cfd3573": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro تک سیم کارت + eSim ظرفیت 256GB - پارت نامبر ZA/A - بدون رجیستری"
+ },
+ "3624d75b-d880-4419-8ffe-11efe99ad60c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل iPhone 18 Pro ظرفیت ۲۵۶ رم ۱۲ گیگابایت نات اکتیو"
+ },
+ "6094deed-d049-4a69-8497-936840831a27": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو ZAA | حافظه 256GB تک سیم کارت | نات اکتیو و رجیستر نشده"
+ },
+ "4b3500b4-2652-43c7-9b9b-1a597f9be718": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro 2026 ظرفیت 256GB - بدون گارانتی و رجیستری نات اکتیو"
+ },
+ "9b600a41-75c7-43e6-9c65-747f17edbfc1": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "آیفون 18 پرو با وضعیت نات اکتیو و بدون رجیستر مطابق کاتالوگ است؛ حافظه ذکر نشده و چیزی برخلاف 256 گیگابایت یا مدل نیست. ZAA نیز مشخصه‌ای متناقض با مدل کاتالوگ نیست.",
+  "raw_title": "گوشی موبایل اپل آیفون18پرو ZAA- گارانتی سلامت و اصالت کالا Not activ بدون رجیستر"
+ },
+ "654fc5d0-aab8-4348-bd25-a43f0e651e7e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو | حافظه 256 گیگابایت نات اکتیو بدون کد"
+ },
+ "edb37216-1fd3-41dd-a109-07955d81f828": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو - پلمپ - بدون ریجستر - آلبالویی burgundy ا Apple iPhone 18 Pro ZAA Single SIM + eSim Storage 256GB And RAM 12GB Mobile Phone - Not Activated - NOT Rigestered"
+ },
+ "34ef0d5a-ff77-48f1-a7da-665fd4e30fbd": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل آیفون مدل iPhone 18 Pro ZAA تک سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو، بدون ریجستر"
+ },
+ "efa80be4-6614-401d-8b56-6a6528e55c6e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro ظرفیت 256 گیگابایت رنگ آلبالویی / گیلاسی (صفر نات‌اکتیو - پارت‌نامبر ZA/A - فاقد گارانتی)"
+ },
+ "d21cb53f-883b-484e-ac31-bc95c3e9049e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro ZA/A Not Active تک سیم‌ کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت - پک اصلی سری M، بدون رجیستری ا Apple iPhone 18 Pro ZA/A Not Active 256GB 12GB RAM"
+ },
+ "b8442f4c-8b51-4c3a-9fc4-db054f6133ca": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرو حافظه 256 گیگابایت ZA/A نات اکتیو بدون رجیستر"
+ },
+ "cc0a0bf6-02a6-4e5c-9d84-a622459d253f": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "آیفون 18 پرو با وضعیت نات اکتیو و بدون رجیستر مطابق کاتالوگ است؛ حافظه ذکر نشده و موردی برخلاف مدل یا ظرفیت 256 گیگابایت در عنوان نیست.",
+  "raw_title": "آیفون 18 پرو ZAA نات اکتیو - (بدون رجیستر)"
+ },
+ "cc312e8d-e966-42ac-a73a-96ad0bd43e7e": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "خیلی ارزان‌تر از بقیه و رجیستر بودنش را نگفته؛ احتمالاً بدون رجیستر",
+  "raw_title": "گوشی موبایل اپل iPhone 16 CH/A ظرفیت 128 گیگابایت رم 8 گیگابایت دو سیمکارت فیزیکی - Not Active - گارانتی اصالت کالا"
+ },
+ "ab717c20-fb5f-4272-9455-9949043936f2": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "گوشی آیفون 16 حافظه 128 گیگابایت دو سیم بدون رجیستر نات اکتیو"
+ },
+ "219396f5-22f3-4f72-870b-e7bd70b9751f": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "گوشی موبایل اپل iPhone 16 128GB دو سیم کارت بدون رجیستر (نات اکتیو)"
+ },
+ "08ecc321-c5ca-449c-b231-5c342635a762": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 CH/A با ظرفیت 128 گیگابایت و رم 8 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "288078e9-89c1-4e79-a311-25d9b58bed25": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "آیفون 16 ظرفیت 128 گیگابایت دوسیم کارت | بدون کد ریجستری | نات اکتیو | پارت cha"
+ },
+ "03463513-b918-4092-92c5-14b6a43202e9": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "خیلی ارزان‌تر از بقیه و رجیستر بودنش را نگفته؛ احتمالاً بدون رجیستر",
+  "raw_title": "گوشی آیفون 16 | حافظه 128 گیگابایت دو سیم‌کارت نات اکتیو بدون کد"
+ },
+ "6910cd4f-8b58-4750-b37b-2cc15a016a15": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "خیلی ارزان‌تر از بقیه و رجیستر بودنش را نگفته؛ احتمالاً بدون رجیستر",
+  "raw_title": "گوشی موبایل اپل مدل (Not Active) iPhone 16 ظرفیت 128 گیگابایت و رم 8 گیگابایت(CH)"
+ },
+ "d734dc79-2eba-4e95-ade4-98b5794e7d88": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "ایفون ۱۶ نرمال ۱۲۸ گیگ دوسیم کارت ch نات اکتیو ( بدون رجیستر ) ا IPhone16 CH ( dual sim ) 128"
+ },
+ "6c776701-2dab-4f2b-809f-06f31c429305": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی اپل دو سیم iPhone 16 ch (Not Active) | حافظه 128 گیگابایت (گارانتی 18 ماهه شرکتی) ا Apple iPhone 16 ch Dual SIM 128GB, 8GB Ram Mobile Phone"
+ },
+ "9c9ef27d-53b9-4c57-a4de-09e0d2c6ce0b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی اپل iphone 16 Non Active 128G و رم 8 گیگ رجیستر شده شرکتی -مشکی"
+ },
+ "d687ea36-2a52-4a88-aa40-fd883a0f0a36": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی اپل دو سیم iPhone 16 (Not Active) | حافظه 128 گیگابایت گارانتی 18 ماهه شرکتی تعویض با رجیستری CH"
+ },
+ "7bbdb1b3-deba-4917-ba70-7f0dac67764e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 16 CH/A ظرفیت 128 گیگابایت - نات اکتیو"
+ },
+ "1a86954a-8d02-4c4c-b954-7aef1b88a857": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی آیفون 16 | حافظه 128 گیگابایت دو سیم‌کارت نات اکتیو رجیسترشده - Ch/a / مشکی / 18 ماه گارانتی شرکتی ا Apple iPhone 16 CH/A Dual SIM 128GB, 8GB Ram Mobile Phone"
+ },
+ "d0cbeaa1-2fab-4e2a-8684-68d344dd49a2": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 16 128GB CH NOT ACTIVE"
+ },
+ "a16aae10-8f2f-4f47-a97e-56187e1a7e3e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 CH/A(Not Active) دو سیمکارت ظرفیت 128 گیگابایت (با گارانتی ۱۸ ماهه و رجیستر شده)"
+ },
+ "dbdf0c51-b213-4617-bbf7-e5a6d7eef918": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "موبایل اپل iPhone 16 CH (Not Active) ظرفیت 128 گیگابایت و رم 8 گیگابایت ا Apple iPhone 16 CH Dual SIM Storage 128GB And RAM 8GB Mobile Phone - registered"
+ },
+ "c83fbc95-5329-4ffe-a751-77ee2f480996": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "موبایل اپل مدل iPhone 16 CH دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت رجیستر شده و نات اکتیو ا Apple iPhone 16 CH Dual SIM Storage 128GB And RAM 8GB Mobile Phone"
+ },
+ "6964f91f-dd12-4b87-95e2-57fd965de5c6": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 CH/A ظرفیت 128 گیگابایت رم 8 گیگابایت رجیستر شده ا Apple iPhone 16 128/8GB CH/A - Not Active"
+ },
+ "c1b85e74-6965-4a01-a06d-16bd3f9b673f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۶ CH دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت (Not Active) ا Apple iPhone 16 CH Dual SIM Storage 128GB And RAM 8GB Mobile Phone (Not Active)"
+ },
+ "9c58cc0d-5f41-47cb-be4b-fa1cf8f81684": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "آیفون ۱۶ حافظه 128 گیگابایت ا iphone 16 128 G"
+ },
+ "d7ce4906-9ce7-42b1-b888-738c0295c341": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۶ | iPhone 16 - ظرفیت 128 گیگابایت رنگ سبز - گارانتی ۱۸ ماهه شرکتی - دارای کد رجیستری - نات اکتیو"
+ },
+ "1570532f-8883-4675-83ab-2dcd04bfec9c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت ا not active پارت نامبر CH/A رجیستر شده"
+ },
+ "89ab3e64-d2f6-4a65-b761-6ac82ac993cc": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 CH دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت - نات اکتیو / ریجستر شده - مشکی"
+ },
+ "fc3fc75c-0aaf-4c10-8d2f-7b3e54db6619": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "اپل مدل iPhone 16 CHA (Not Active) حافظه 128 گیگ با گارانتی 18 ماهه شرکتی"
+ },
+ "f3b05ca5-2806-4eab-8929-23577fbbb407": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 2024 ظرفیت 128 گیگابایت رجیستر شده"
+ },
+ "769f7ad8-c7ca-4480-8ba8-d5bda1974c40": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 ch Not Active دو سیم کارت ظرفیت 128 گیگابایت - رم 8 گیگابایت ا Apple iPhone 16 dual sim CH Not Active 128 GB and 8GB Mobile Phone"
+ },
+ "896ba462-23a1-404b-a4c3-77f0389f6bd9": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "آیفون 16 حافظه 128 گیگابایت (CHA) NotActive رجیستر با گارانتی"
+ },
+ "4f7f8a6a-211f-4422-8b33-051a51b2e6ff": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون 16 نات اکتیو CH/A ظرفیت 128 گیگابایت رم 8 گیگابایت ا Apple iPhone 16 CH/A 128GB/8GB Not Active"
+ },
+ "925dcca6-c461-4111-87b0-738737012677": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 16 CH دو سیم‌کارت ظرفیت 128 گیگابایت رم 8 گیگابایت رجیستر شده با گارانتی - نات اکتیو - سبز ا Apple iPhone 16 CH Dual SIM 128GB 8GB RAM Registered with Warranty - Not active"
+ },
+ "146a4b07-4403-4f0a-9ff4-241bda7bfdab": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "آیفون 16 حافظه 128 گیگابایت CH/A نات اکتیو با رجیستر"
+ },
+ "a2260959-c158-4be7-a743-5906cd77d00d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 ظرفیت 128 گیگابایت رم 8 گیگابایت - نات اکتیو/ رجیستر شده"
+ },
+ "b5a047f4-f001-440d-be60-d86d26bf3c4b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی اپل iPhone 16 ظرفیت 128 گیگابایت | نات اکتیو"
+ },
+ "cad44c01-6d07-47d5-a813-442a626f9cdc": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 Not Active دو سیم‌ کارت ظرفیت 128 رم 8 گیگابایت"
+ },
+ "892ea0c8-e5cc-417b-a01f-bef920f85259": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 CH/A ظرفیت 128 گیگابایت رم 8 گیگابایت - رجیستر شده"
+ },
+ "5bc16af3-8e06-4913-a420-38f9b26d34fe": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 128 در عنوان",
+  "raw_title": "گوشی موبایل اپل آیفون 16 ظرفیت 128 گیگابایت رم 8 گیگابایت"
+ },
  "76b76fb9-0c93-45b4-98eb-f67aa3960c8e": {
   "status": "ok",
   "by": "rules",
@@ -14747,6 +16259,12 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ Galaxy S26 Ultra ظرفیت 256 گیگابایت و رم 12 گیگابایت"
  },
+ "9a49ee34-f42d-4aab-aac0-d08500e633c4": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان برند سامسونگ و مدل Galaxy S26 Ultra را ذکر کرده و هیچ اشاره‌ای به حافظه، رم، نسخه شبکه یا وضعیت استفاده‌شده/رفربیش ندارد؛ بنابراین با محصول کاتالوگ (S26 Ultra 5G) مغایرتی ندارد.",
+  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy S26 Ultra - ویتنام (رجیستر با فراگارانتی)"
+ },
  "05f3911f-f4ad-4035-98df-e9e1d4f44bcb": {
   "status": "ok",
   "by": "rules",
@@ -14945,6 +16463,12 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ مدل Galaxy S26 Ultra ظرفیت 256 گیگابایت و رم 12 گیگابایت"
  },
+ "b89387b5-7f4f-4162-bc8a-c0302d22d5a0": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان برند سامسونگ و مدل Galaxy S26 Ultra را دارد و فقط گارانتی ذکر شده است؛ نبودن پسوند 5G یا حافظه/رم در عنوان به‌معنای مغایرت نیست.",
+  "raw_title": "Galaxy S26 Ultra گارانتی 18 ماه شرکتی"
+ },
  "73437068-a07a-4c2e-a24b-d576775d451b": {
   "status": "ok",
   "by": "rules",
@@ -15016,6 +16540,54 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی سامسونگ S26 Ultra 5G | حافظه 256 رم 12 گیگابایت"
+ },
+ "9d48b489-c1de-43c4-b750-3f9b91aa6729": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس حافظه 256 گیگابایت رجیستر شده ZAA نات اکتیو"
+ },
+ "b9a572ef-9307-4209-8d30-393d3415f4b0": {
+  "status": "used",
+  "by": "rules",
+  "reason": "کالای کارکرده یا استوک",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 17 Pro Max CHA دو سیم کارت ظرفیت 256 گیگابایت بدون رجیستر | کارکرده"
+ },
+ "f9c21992-fa35-4f8c-b309-4705fbc9ce2f": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "خیلی ارزان‌تر از بقیه و رجیستر بودنش را نگفته؛ احتمالاً بدون رجیستر",
+  "raw_title": "گوشی موبایل اپل مدل (Not Active) iPhone 17 Pro Max ظرفیت 256 گیگابایت و رم 12 گیگابایت(CH)"
+ },
+ "bc7cf778-cf11-4774-904e-068ac32115be": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل IPhone17 Pro Max CH/A ظرفیت 256 گیگابایت رم 12 گیگابایت - Not Active - دو سیم کارت فیزیکی - رجستر گارانتی اصالت کالا"
+ },
+ "516179bd-9ed5-43e1-9625-ea9ba85faff6": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۷پرو مکس | iPhone 17 Pro Max - ظرفیت ۲۵۶ گیگابایت رنگ نارنجی - گارانتی ۱۸ ماهه شرکتی - دارای کد رجیستری - نات اکتیو"
+ },
+ "20073d68-c241-4891-9754-cdd8b0314383": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 17 پرو مکس | حافظه 256 گیگابایت دو سیم‌کارت نات اکتیو همراه با کد رجیستری"
+ },
+ "4fc9211a-864b-4495-a22b-fae9efe5e405": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 17 Pro Max CH/A ظرفیت 256 گیگابایت رم 12 گیگابایت - Not Active رجیستر شده"
+ },
+ "6ba2f29e-2af7-492c-b57c-6d77ea53d973": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 17 پرو مکس 256 گیگابایت دو سیم کارت فیزیکی رجیستر شده | iPhone 17 Pro Max 256GB CH/A ( Not Active ) | پایتخت۱۳۶"
  },
  "5f299bb1-0074-4e82-aa87-15c8df3318b6": {
   "status": "ok",
@@ -15863,6 +17435,12 @@
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل شیائومی مدل Redmi A3 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ا ردمی آ ۳ (Redmi A3) (128GB/4GB)؛ اقتصادی و خوش‌قیمت با طراحی مدرن، نمایشگر بزرگ، حافظه مناسب و عملکرد روان برای استفاده روزمره."
  },
+ "7b16c7ff-1c51-4870-838e-7d86be94b38b": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان مدل Redmi A3 4G را ذکر کرده و پسوند 4G با محصول کاتالوگ (Redmi A3) contradiction ندارد؛ حافظه و رم ذکر نشده‌اند و اشاره‌ای به نسخهٔ متفاوت، استوک/ریپک/نمایشگاهی نیز وجود ندارد.",
+  "raw_title": "گوشی شیائومی (Xiaomi) مدل Redmi A3 4G شرکتی با گارانتی ۱۸ ماهه"
+ },
  "05f17a73-a3cf-4a3e-b4bc-1670417ed7ee": {
   "status": "ok",
   "by": "rules",
@@ -16427,6 +18005,78 @@
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل Xiaomi مدل Redmi A3 (RAM 4) ظرفیت 128GB - مشکی"
  },
+ "9b35cb83-5156-4a45-bd17-85780957c8b8": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی اپل آیفون 18 پرو ظرفیت 512 گیگابایت Apple iPhone 18 Pro یک سیم کارت فیزیکی + eSIM بدون رجیستر (Not Active"
+ },
+ "043b392a-1400-4a0f-8937-4d3d8d8a6325": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو حافظه 512 گیگابایت بدون رجیستر نات اکتیو"
+ },
+ "739d2bed-e16b-4a78-9052-b5c82ac76283": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو حافظه 512 گیگابایت تک سیمکارت نات اکتیو (بدون رجیستر) ا Apple iPhone 18 Pro 512GB 1Sim (Not Active)"
+ },
+ "007b4a3d-64cc-43e9-b8c8-73b62920175f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "آیفون 18 پرو ظرفیت 512 گیگابایت تک سیم کارت | بدون ریجستر | نات | پارت zaa"
+ },
+ "d004c039-5c04-4f95-ba5d-c70408df7a40": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro 2026 ظرفیت 512GB - بدون گارانتی و رجیستری نات اکتیو"
+ },
+ "c42e20a9-56fa-4e39-8a07-b2a3d198649e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو | حافظه 512 گیگابایت یک سیم‌کارت نات اکتیو ZA/A (بدون رجیستری) ا iPhone 18 Pro ZA/A 256 NotActive"
+ },
+ "7987a576-e1b0-4933-b888-6419365274ac": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل آیفون 18 پرو مکس ظرفیت 256 گیگابایت Apple iPhone 18 Pro Max دو سیم کارت فیزیکی بدون رجیستر (Not Active"
+ },
+ "c472228c-bba9-4c18-8c76-8dd1417d6335": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max CH/A با 12 گیگابایت رم ظرفیت 256 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "dca66495-9166-42a0-a5ea-750dd6d369df": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون ۱۸ پرو مکس ۲۵۶ گیگ | دو سیم کارت CH | نات اکتیو و رجیستر نشده"
+ },
+ "1d92799d-4afd-4401-bb6a-4b15be8cc780": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرومکس حافظه 256 گیگابایت cha نات اکتیو"
+ },
+ "524a33aa-16c7-4b29-88fa-f92625193900": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون18پرومکس حافظه ی داخلی 256 گیگابایت نات اکتیو بدون رجیستر CH"
+ },
+ "d2a60908-09c9-4be3-a172-4ac142dd4b29": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max CH دو سیم کارت ظرفیت 256 گیگابایت رم 12 گیگابایت - نات اکتیو/ نات رجیستر"
+ },
  "8fd4be63-3225-433a-bf5d-69238784ebf8": {
   "status": "ok",
   "by": "rules",
@@ -16834,6 +18484,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل شیائومی پوکو C85 4G ظرفیت 256 گیگابایت رم 8 گیگابایت ا Xiaomi Poco C85 4G 256GB RAM 8GB Smartphone"
+ },
+ "b5dc9f1d-c488-4116-88c4-dc9a0b271479": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان مدل POCO C85 4G را ذکر کرده و با محصول کاتالوگ از نظر برند و مدل سازگار است؛ حافظه و رم ذکر نشده و تناقضی نیز وجود ندارد. عنوان به‌صورت شرکتی/گارانتی است و اشاره‌ای به استوک، ریپک یا نمایشی بودن ندارد.",
+  "raw_title": "گوشی پوکو (POCO) مدل POCO C85 4G شرکتی با گارانتی ۱۸ ماهه"
  },
  "b5da85a0-d29f-4235-bccf-367d5f9284ce": {
   "status": "ok",
@@ -17597,6 +19253,192 @@
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل شیائومی Poco C85 حافظه 256 گیگابایت و رم 8 گیگابایت 4G (گلوبال) +شارژر"
  },
+ "c9a9d4dd-c076-457b-aa9b-848da3e6a81c": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro Max رنگ زرشکی (Burgundy) حافظه 256 گیگ نات اکتیو ZA/A تک سیم‌کارت eSim بدون گارانتی و رجیستری"
+ },
+ "204d257c-4cbb-4c95-bd79-74c9b981e5bf": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس | حافظه 256 گیگابایت | نات اکتیو | پارت Zaa (بدون رجیستر)"
+ },
+ "8abca2ec-46fe-49f4-94ab-23f36e4c1ae4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرو مکس 256 گیگابایت ZAA نات اکتیو iPhone 18 Pro Max 256GB Not Active ( بدون رجیستر) ا Apple iPhone 18 Pro Max 256GB ZA/A Not Active - 12GB RAM"
+ },
+ "178a761c-8e09-4dd9-877a-367dd928afc9": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس ZAA حافظه 256 گیگابایت نات اکتیو-(بدون رجیستر)"
+ },
+ "8e7fb7e0-8377-43ae-9232-d6b6d1522425": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس | حافظه 256 گیگابایت یک سیم‌کارت نات اکتیو ZA/A (بدون رجیستری) ا iPhone 18 ProMax ZA/A 256G NotActive"
+ },
+ "229b143b-b8af-42b1-a6c1-5e459e8413ea": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ZA/A با 12 گیگابایت رم ظرفیت 256 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "8e281d40-f679-4897-aeb0-4c1340e78056": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس حافظه 256 گیگابایت بدون رجیستر نات اکتیو"
+ },
+ "819cea81-c739-4fd5-a834-0a65c2c899c1": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل iPhone 18 Pro Max ظرفیت ۲۵۶ رم ۱۲ گیگابایت نات اکتیو"
+ },
+ "6677b68c-c7b4-4aec-9a9f-a09f30180d35": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرومکس حافظه 256 گیگابایت ZAA نات اکتیو (بدون رجیستر)"
+ },
+ "8cee51e0-f36d-4b52-b2fb-d98c143acde6": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ZAA تک سیم کارت + eSim ظرفیت 256 گیگابایت رم 12 گیگابایت - نات اکتیو/ نات رجیستر"
+ },
+ "365bab81-a84a-4c21-a6a4-bf07d40900e4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرو مکس iPhone 18 Pro Max | حافظه 256 گیگابایت تک سیمکارت ZAA آکبند نات اکتیو (بدون ریجستری) - رنگ: سیلور"
+ },
+ "8d5c05cf-f3fe-4137-b35d-8b2d182f7f30": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ZA/A (Not Active) دو سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو - نقره ای _ بدون ریجستر"
+ },
+ "4057dd76-cc88-41c3-9f2d-98ef8f8878ae": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس حافظه 256 گیگابایت تک سیمکارت نات اکتیو (بدون رجیستر) ا Apple iPhone 18 Pro Max 256GB 1Sim (Not Active)"
+ },
+ "64bbe375-3475-46b7-a03e-7dd0bc3dc073": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو ZAA (بدون ریجستری) - شرابی - Burgundy ا Apple iPhone 18 Pro Max 256GB"
+ },
+ "366eee67-bfbe-4047-b5c6-581d63734d21": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro Max ظرفیت 256 گیگابایت ZAA - نات اکتیو ا Apple iPhone 18 Pro Max 256GB"
+ },
+ "77dcdaa4-a147-4a73-8651-89a197e1fa16": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro Max 2026 ظرفیت 256GB - بدون گارانتی و رجیستری نات اکتیو"
+ },
+ "2eed8f0b-1575-4301-a9ac-4e0e63acf623": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس | حافظه 256 گیگابایت نات اکتیو بدون کد"
+ },
+ "54b49a68-6189-431a-b4bd-4506371de64a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون iPhone 18 Pro Max ZAA حافظه 256 گیگابایت-بدون رجیستر"
+ },
+ "9b169ab2-d4c7-480a-874b-1685b4cd7ddc": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max Zaa تک سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو - بدون ریجستر - ارغوانی ا Apple iPhone 18 Pro Max (ZAA) - Single SIM, 256GB Storage, 12GB RAM - Not Activated - Unregistered"
+ },
+ "91cb1531-7275-4519-aacf-a54dd3b38131": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ZAA ظرفیت 256 گیگابایت و رم 12 گیگابایت نات اکتیو بدون رجیستر"
+ },
+ "3b506ddc-93ab-4215-b375-e77c6eb80a1a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی iPhone 18 Pro Max ZAA ظرفیت 256GB تک سیم کارت (نات اکتیو - بدون رجیستر)"
+ },
+ "884465a7-ae6d-468b-87fe-57e3049ae97e": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی اپل آیفون 18 پرو مکس ظرفیت 256 گیگابایت Apple iPhone 18 Pro Max یک سیم کارت فیزیکی + eSIM بدون رجیستر (Not Active"
+ },
+ "1d5ef909-b243-494a-a35e-5272fa6273e1": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل آیفون مدل iPhone 18 Promax ZAA تک سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت - نات اکتیو، بدون ریجستر"
+ },
+ "eee51501-9325-4f48-b339-52b10d4fbd4b": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل Iphone 18 pro max ZA/A ظرفیت 256 گیگابایت رم 12 نات اکتیو بدون ریجستر ا Apple iPhone 18 Pro Max Not Active 256 GB"
+ },
+ "a4dd8c4f-5bc4-4214-9a00-98f723afa0b5": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون ۱8 پرومکس ۲۵۶ گیگابایت پارت نامبر ZAA نات اکتیو بدون ریجستر ا Apple iPhone 18 Pro Max 256GB ZAA"
+ },
+ "d7342298-d938-4055-b558-0c48f4be27e4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس | حافظه 256 گیگابایت نات اکتیو"
+ },
+ "444f2dca-d7f4-4c4e-8e50-74056b59a029": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون18پرومکس حافظه ی داخلی 256گیگابایت نات اکتیو بدون رجیستر ZAA"
+ },
+ "51eec59a-3b2e-4ccf-8c56-c61abac5b75a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "آیفون 18 پرومکس حافظه 256 گیگابایت ZA/A نات اکتیو بدون رجیستر"
+ },
+ "3d45a20a-2804-4f83-8279-a1760dbeab9a": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "موبایل اپل iPhone 18 Pro Max ظرفیت 256 گیگابایت رنگ آبی پارت نامبر ZAA نات اکتیو (Not Active)"
+ },
+ "5b879879-4787-4494-a6b4-ee3ff885f22c": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان برند و مدل آیفون 18 پرو مکس را مطابق کاتالوگ دارد و واریانت نات اکتیو/بدون رجیستر نیز ذکر شده است. حافظه ذکر نشده اما چیزی خلاف حافظه ۲۵۶ گیگابایت یا سایر مشخصات کاتالوگ در عنوان نیست.",
+  "raw_title": "آیفون 18 پرو مکس ZAA نات اکتیو - (بدون رجیستر)"
+ },
+ "0f6e378c-8542-42ca-ad94-6001b9c89b57": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل iPhone 18 Pro Max حافظه 256 گیگ نات اکتیو ZA/A تک سیمکارت + eSim"
+ },
  "f7bcd1fe-e917-4aed-bce0-be46076e4688": {
   "status": "ok",
   "by": "rules",
@@ -18011,6 +19853,12 @@
   "reason": "حافظه‌ی 64 در عنوان",
   "raw_title": "گوشی موبايل سامسونگ مدل Galaxy A07 4G ظرفیت 64 گیگابایت رم 4 گیگابایت ا Samsung Galaxy A07 4G 64/4GB"
  },
+ "6523f845-ac10-481f-8956-f8849c515e02": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان فقط برند سامسونگ و مدل Galaxy A07 را ذکر کرده و هیچ اشاره‌ای به نسخه 5G، حافظه/رم متفاوت، یا فروش کالای دست‌دوم/رفربیش ندارد؛ بنابراین با A07 4G سازگار است.",
+  "raw_title": "Samsung Galaxy A07 - سامسونگ گلکسی A07"
+ },
  "10298d72-26a4-4918-93f1-95fc4f8d6c84": {
   "status": "ok",
   "by": "rules",
@@ -18304,6 +20152,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 64 در عنوان",
   "raw_title": "سامسونگ مدل Galaxy A07 ظرفیت 64 گیگابایت و رم 4 گیگابایت"
+ },
+ "62783733-992c-43ec-a3cd-8402a9b99189": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان گوشی موبایل سامسونگ مدل Galaxy A07 را معرفی می‌کند و هیچ قید دیگری مانند 5G، ظرفیت یا رم متفاوت، یا دست‌دوم بودن در آن نیامده است؛ لذا با محصول A07 4G یکسان است.",
+  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A07"
  },
  "81099811-8f96-4321-a6ef-45da98356305": {
   "status": "ok",
@@ -19493,6 +21347,72 @@
   "reason": "حافظه‌ی 64 در عنوان",
   "raw_title": "گوشی موبایل Samsung مدل Galaxy A07 (RAM 4) ظرفیت 64GB - بنفش"
  },
+ "a58ed0e6-a00a-44a5-b827-5d74749bdefe": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro Max رنگ مشکی (Black) حافظه 512 گیگابایت نات اکتیو ZA/A تک سیم‌کارت eSim بدون گارانتی و رجیستری"
+ },
+ "53a5d07a-2d26-45a6-bd1b-0211a7253748": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس حافظه 512 گیگابایت تک سیمکارت نات اکتیو (بدون رجیستر) ا Apple iPhone 18 Pro Max 512GB 1Sim (Not Active)"
+ },
+ "baf23a21-a098-45a2-8397-5f1a366524ba": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "آیفون 18 پرو مکس ظرفیت 512 گیگابایت تک سیم کارت | بدون ریجستر | نات | پارت zaa"
+ },
+ "41a93a9a-24eb-448a-ab28-2a7f798f1baf": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس حافظه 512 گیگابایت بدون رجیستر نات اکتیو"
+ },
+ "49bcb717-40db-47e8-95b7-14bbfb35edeb": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ZA/A با 12 گیگابایت رم ظرفیت 512 گیگابایت - نات اکتیو - بدون رجیستر"
+ },
+ "904b7e80-9fa4-4515-8ab3-bbf347805bb0": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس ZAA حافظه 512 گیگابایت نات اکتیو-(بدون رجیستر)"
+ },
+ "a1afe297-111e-4f85-88fe-823b446bfac1": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرومکس حافظه 512 گیگابایت ZAA نات اکتیو"
+ },
+ "ca04c44b-0ae3-43cc-bad7-6c09eef8d018": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 18 Pro Max ZAA تک سیم کارت + eSim ظرفیت 512 گیگابایت رم 12 گیگابایت - نات اکتیو/ نات رجیستر"
+ },
+ "840492ae-a4e8-493a-befb-50026dfd2c43": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی آیفون 18 پرو مکس | حافظه 512 گیگابایت یک سیم‌کارت نات اکتیو ZA/A (بدون رجیستری) ا Apple 18 ProMax ZA/A 512 NotActive"
+ },
+ "963531fe-8501-4156-9aa0-76568e1baf8d": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی موبایل اپل iPhone 18 Pro Max 2026 ظرفیت 512GB - بدون گارانتی و رجیستری نات اکتیو"
+ },
+ "04452f9e-fa89-46be-b0e5-1de3028c29e4": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 512 در عنوان",
+  "raw_title": "گوشی اپل آیفون 18 پرو مکس ظرفیت 512 گیگابایت Apple iPhone 18 Pro Max یک سیم کارت فیزیکی + eSIM بدون رجیستر (Not Active"
+ },
  "2d2c924e-8201-4902-8a3b-aa7da14863c5": {
   "status": "ok",
   "by": "rules",
@@ -19660,6 +21580,12 @@
   "by": "rules",
   "reason": "حافظه‌ی 256 در عنوان",
   "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A36 5G دو سیم حافظه 256 گیگابایت و رم 8 گیگابایت ا Samsung Galaxy A36 5G Dual SIM 256GB, 8GB Ram Mobile Phone"
+ },
+ "0ed03c62-509d-4f3d-8951-83525090a91c": {
+  "status": "ok",
+  "by": "claude",
+  "reason": "عنوان فروشنده برند سامسونگ و مدل Galaxy A36 5G و ویتنام را ذکر کرده است. عدم ذکر حافظه یا رم با محصول کاتالوگ مغایرتی ندارد.",
+  "raw_title": "ٍٍٍٍSamsung Galaxy A36 5G - سامسونگ گلکسی A36 (ویتنام)"
  },
  "6a3c5b98-6f23-4d21-a4bd-2663c8554694": {
   "status": "ok",
@@ -22079,118 +24005,46 @@
   "reason": "حافظه‌ی 128 در عنوان",
   "raw_title": "گوشی موبایل Xiaomi مدل Redmi A5 (RAM 4) ظرفیت 128GB - آبی"
  },
- "28cda1c7-adab-4cd8-acaf-dd419b719b69": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی سامسونگ Galaxy S 25 FE 5G ا سامسونگ | سامسونگ Galaxy S 25 FE 5G"
+ "aa85dab5-f36a-4f41-9717-ef4a7290abf9": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل آیفون iPhone 16 Pro Max ZA/A Not Active ظرفیت 256 گیگابایت 8 گیگابایت - ریجستر شده شرکتی (نات اکتیو)"
  },
- "5fd120df-b5fe-4755-baf0-46dbd07df50b": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy S25 FE - ویتنام"
+ "3a71b407-0b2b-4c45-a86b-4e2b1afb1e7a": {
+  "status": "mismatch",
+  "by": "rules",
+  "reason": "عنوان بدون رجیستر است، کالا رجیستر شده",
+  "raw_title": "گوشی آیفون 16 پرو مکس حافظه 256 گیگابایت دو سیم بدون رجیستر نات اکتیو"
  },
- "bcc3c5ce-4c80-4fe1-8892-75d40c800376": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "Samsung Galaxy S25 FE - سامسونگ گلکسی اس 25 اف ای (ویتنام)"
+ "4910b4a0-1c2a-4d25-b227-769b4bbebf57": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 Pro Max ZAA دو سیم کارت ظرفیت 256 گیگابایت - نات اکتیو - با کد رجیستری و گارانتی شرکتی"
  },
- "7cca5801-d17e-4892-a36c-dac2fc488697": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی سامسونگ (ویتنام) S25 FE 5G"
+ "9dcab22b-b5ba-436b-b76e-05866ef3516f": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی آیفون 16 پرو مکس | حافظه 256 گیگابایت دو سیم‌کارت نات اکتیو شرکتی همراه کد"
  },
- "daff4fab-50e6-44d5-bf63-218f035f69b7": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی شیائومی Redmi 15C"
+ "e90de194-3c49-4e43-9152-b09468353c04": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل مدل IPHONE 16ProMax ZA/A 256G-Not Active-ریجستری شرکتی-18 ماه گارانتی-دوسیم کارت فیزیکی"
  },
- "e24197bc-503e-4371-8a30-0c74608fa7e8": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A57 - ویتنام"
+ "1ce05790-123e-46f3-9527-816fc44a2c89": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل iPhone 16 Pro Max ظرفیت 256 گیگابایت رنگ مشکی تیتانیوم (پلمپ نات اکتیو - دو سیم‌کارت ZA/A - رجیستر شده با گارانتی ۱۸ ماهه شرکتی)"
  },
- "d03c89cd-1180-467e-9cbe-e49312f6ece7": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "Samsung Galaxy A57 5G - سامسونگ گلکسی A57 (ویتنام)"
- },
- "fa125658-6ddd-4cfe-a8de-77420f0578a1": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی سامسونگ Galaxy a56 5G ا سامسونگ | سامسونگ Galaxy a56 5G"
- },
- "504e1d47-3d01-4d5f-9929-894c39399b45": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "Samsung Galaxy A56 - سامسونگ گلکسی A56 (ویتنام)"
- },
- "89ab3c65-33af-49ad-ae04-31fb8b8e0bd4": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "ٍSamsung Galaxy A17 - سامسونگ گلکسی A17"
- },
- "5ea03fc9-895c-45a7-b81e-78f25a1943ae": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G - ویتنام"
- },
- "581bce22-7019-4434-b062-3fe5e7e64cc2": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی پوکو (POCO) مدل POCO C71 4G شرکتی با گارانتی ۱۸ ماهه"
- },
- "9a49ee34-f42d-4aab-aac0-d08500e633c4": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy S26 Ultra - ویتنام (رجیستر با فراگارانتی)"
- },
- "b89387b5-7f4f-4162-bc8a-c0302d22d5a0": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "Galaxy S26 Ultra گارانتی 18 ماه شرکتی"
- },
- "7b16c7ff-1c51-4870-838e-7d86be94b38b": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی شیائومی (Xiaomi) مدل Redmi A3 4G شرکتی با گارانتی ۱۸ ماهه"
- },
- "b5dc9f1d-c488-4116-88c4-dc9a0b271479": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی پوکو (POCO) مدل POCO C85 4G شرکتی با گارانتی ۱۸ ماهه"
- },
- "6523f845-ac10-481f-8956-f8849c515e02": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "Samsung Galaxy A07 - سامسونگ گلکسی A07"
- },
- "62783733-992c-43ec-a3cd-8402a9b99189": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "گوشی موبایل سامسونگ مدل Galaxy A07"
- },
- "0ed03c62-509d-4f3d-8951-83525090a91c": {
-  "status": "unchecked",
-  "by": "none",
-  "reason": "حافظه در عنوان نیامده؛ بررسی نشد",
-  "raw_title": "ٍٍٍٍSamsung Galaxy A36 5G - سامسونگ گلکسی A36 (ویتنام)"
+ "53ea8189-e465-402b-afec-6ed2e66e31ec": {
+  "status": "ok",
+  "by": "rules",
+  "reason": "حافظه‌ی 256 در عنوان",
+  "raw_title": "گوشی موبایل اپل مدل آیفون ۱۶ پرو مکس | iPhone 16 Pro Max - ظرفیت 256 گیگابایت رنگ تیتانیوم مسی - گارانتی ۱۸ ماهه شرکتی - دارای کد رجیستری - نات اکتیو"
  }
 }
