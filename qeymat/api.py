@@ -116,6 +116,11 @@ def index(product_id: str | None = None) -> FileResponse:
     return FileResponse(WEB / "index.html")
 
 
+@app.get("/torob")  # design mockup: Torob's home page with a «ترب‌حساب» shortcut that opens this app
+def torob_home() -> FileResponse:
+    return FileResponse(WEB / "torob.html")
+
+
 @app.get("/api/meta")
 def meta() -> dict:
     offers = load_offers()
