@@ -60,7 +60,9 @@ def rule_check(title: str, product: dict) -> tuple[str, str]:
     sizes = {int(n) for n in re.findall(r"(?<!\d)(\d{2,4})(?!\d)", t) if int(n) in SIZES}
     if "1TB" in t.upper() or "ترابایت" in t:
         sizes.add(1024)
-    storage = product["storage_gb"]
+    storage = product.get("storage_gb")
+    if storage is None:  # a pasted link that isn't a Torob-style phone title: nothing to compare
+        return "ambiguous", "حافظه‌ی کالا معلوم نیست"
     if storage in sizes:
         return "ok", f"حافظه‌ی {storage} در عنوان"
     if sizes:
@@ -97,11 +99,10 @@ TITLES_SCHEMA = {
 }
 
 
-def check_titles() -> None:
-    products = {p["product_id"]: p for p in json.loads((DATA / "products.json").read_text())}
-    offers = json.loads((DATA / "offers.json").read_text())
-    path = DATA / "title_checks.json"
-    old = json.loads(path.read_text()) if path.exists() else {}
+def rule_results(products: dict[str, dict], offers: list[dict], old: dict | None = None) -> tuple[dict, dict]:
+    """The rules, without the AI: -> (results by offer_id, ambiguous offers by product_id).
+    Earlier AI verdicts in `old` are kept for unchanged titles."""
+    old = old or {}
     results: dict[str, dict] = {}
     ambiguous: dict[str, list[dict]] = defaultdict(list)
     for o in offers:
@@ -130,6 +131,14 @@ def check_titles() -> None:
                     and not REGISTERED.search(o["raw_title"].translate(FA_DIGITS))):
                 results[o["offer_id"]] = {**r, "status": "mismatch", "by": "rules",
                                           "reason": "خیلی ارزان‌تر از بقیه و رجیستر بودنش را نگفته؛ احتمالاً بدون رجیستر"}
+    return results, ambiguous
+
+
+def check_titles() -> None:
+    products = {p["product_id"]: p for p in json.loads((DATA / "products.json").read_text())}
+    offers = json.loads((DATA / "offers.json").read_text())
+    path = DATA / "title_checks.json"
+    results, ambiguous = rule_results(products, offers, json.loads(path.read_text()) if path.exists() else {})
 
     error = None
     for pid, rows in ambiguous.items():

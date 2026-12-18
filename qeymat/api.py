@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import json
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -255,9 +256,30 @@ def ask(body: AskBody) -> dict:
     text = body.text.strip()[:500]
     if not text:
         raise HTTPException(400, "empty request")
-    need, source, error = ai.parse_need(text, load_products())
+    known = load_products()
+    with ThreadPoolExecutor(1) as pool:  # Torob's search runs while the AI reads the request
+        found = pool.submit(live.search_variants, text, _catalog_items())
+        need, source, error = ai.parse_need(text, known)
+        groups, found_in = found.result()
+    for g in groups:
+        for v in g["variants"]:
+            p = known.get(v["product_id"])
+            v["in_catalog"] = bool(p and not p.get("imported"))
+            if p and p.get("brand") == "Apple":  # our label: registration as the sellers state it
+                v["registered"], v["note"] = p["registered"], p["variant_note"]
+            if p:
+                v["image"] = _image(p)
     preset = next(p for p in RATE_PRESETS if p["id"] == need["money_place"])
-    return {"need": need, "rate": preset["rate"], "source": source, "error": error}
+    return {"need": need, "rate": preset["rate"], "source": source, "error": error, "torob": groups, "torob_source": found_in}
+
+
+def _catalog_items() -> list[dict]:
+    """Our own phones in the shape of Torob's search results, for when Torob doesn't answer."""
+    offers: dict[str, list[int]] = {}
+    for o in load_offers():
+        offers.setdefault(o.product_id, []).append(o.cash_price)
+    return [{"product_id": pid, "title": p["torob_title"], "price": min(offers[pid]), "shops": len(offers[pid]), "image": None}
+            for pid, p in load_products().items() if pid in offers]
 
 
 _explanations: dict[tuple, dict] = {}

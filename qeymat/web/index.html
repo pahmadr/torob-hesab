@@ -207,6 +207,19 @@
   .hwhy { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
   .howbtn { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
   .howbtn:hover { color: var(--ink); text-decoration: underline; }
+  /* which variant: after a search by name, the matching products on Torob */
+  .vtabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .vlist { display: grid; gap: 8px; }
+  .vopt { display: grid; grid-template-columns: 44px minmax(0,1fr) auto; gap: 12px; align-items: center; text-align: right; width: 100%;
+    font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; cursor: pointer; }
+  .vopt:hover, .vopt:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; outline: 0; }
+  .vopt img { width: 44px; height: 44px; object-fit: contain; border-radius: 8px; background: #fff; }
+  .vopt .vn { font-weight: 700; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .vopt .vs { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .vopt .vp { text-align: left; white-space: nowrap; font-weight: 700; }
+  .vopt .vp small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
+  .vfoot { font-size: 12.5px; color: var(--muted); margin: 0; }
+  #variantBody { max-height: 70vh; overflow-y: auto; }
   dialog.dlg.wide { width: min(820px, 94vw); }
   dialog.dlg.wide .dlg-body { max-height: 70vh; overflow-y: auto; display: block; }
   .sources h2 { font-size: 16px; }
@@ -383,6 +396,8 @@
     /* dialogs become bottom sheets */
     dialog.dlg, dialog.dlg.wide { width: 100vw; max-width: 100vw; margin: auto 0 0; border-radius: 18px 18px 0 0; max-height: 88vh; }
     dialog.dlg.wide .dlg-body { max-height: calc(88vh - 70px); }
+    #variantBody { max-height: calc(88vh - 70px); }
+    .vopt { grid-template-columns: 40px minmax(0,1fr) auto; gap: 10px; padding: 10px; }
     .dlg-body { padding: 14px 16px; }
   }
 </style>
@@ -428,6 +443,10 @@
     <div class="dlg-foot"><button class="btn" id="settingsDone" type="button">نمایش نتیجه</button></div>
   </dialog>
 
+  <dialog class="dlg" id="variantDlg">
+    <div class="dlg-head"><h2>کدام را می‌خواهی؟</h2><button class="dlg-x" id="variantClose" type="button" aria-label="بستن">×</button></div>
+    <div class="dlg-body" id="variantBody"></div>
+  </dialog>
   <dialog class="dlg wide" id="sourcesDlg">
     <div class="dlg-head"><h2>چطور حساب می‌کنیم؟</h2><button class="dlg-x" id="sourcesClose" type="button" aria-label="بستن">×</button></div>
     <div class="dlg-body sources" id="sources"></div>
@@ -845,9 +864,62 @@ async function ask(ev) {
       + (n.question ? `<div class="q">${esc(n.question)}</div>` : '');
     LAST_ASK = { text, summary };
     $('askOut').innerHTML = summary;
+    // The phone they named, as Torob sells it: several storage sizes or registrations -> they pick one
+    const groups = (r.torob || []).filter((g) => g.variants.length);
+    if (groups.length) {
+      const all = groups.flatMap((g) => g.variants);
+      if (all.length === 1) return pickVariant(all[0]);
+      VARIANTS = groups; VARIANTS_FROM = r.torob_source;
+      $('askOut').innerHTML = summary + '<div><button class="linkbtn" type="button" id="variantAgain">انتخاب مدل</button></div>';
+      $('variantAgain').onclick = () => showVariants(0);
+      return showVariants(0);
+    }
     await loadPhones();
     const first = PHONES.find((r) => !filterIds || filterIds.includes(r.product_id));
     if (first) { autoExplain = true; select(first.product_id); }
+  } finally { $('askBtn').disabled = false; }
+}
+
+// ---------- after a search by name: pick one of the phone's variants found on Torob
+
+let VARIANTS = [], VARIANTS_FROM = 'torob';
+function variantLabel(v) {
+  const size = v.storage_gb >= 1024 ? `${fa(v.storage_gb / 1024, 0)} ترابایت` : `${fa(v.storage_gb, 0)} گیگ`;
+  const reg = v.registered === true ? '<span class="lab good">رجیستر شده</span>'
+    : v.registered === false ? '<span class="lab warn">بدون رجیستر</span>' : '';
+  const rest = [v.ram_gb ? `رم ${fa(v.ram_gb, 0)}` : '', ...(v.note || '').split('، ').filter((x) => x && !/رجیستر/.test(x))];
+  return { size, reg, rest: rest.filter(Boolean).join('، ') };
+}
+function showVariants(i) {
+  const g = VARIANTS[i];
+  const tabs = VARIANTS.length > 1
+    ? `<div class="vtabs" role="tablist">${VARIANTS.map((x, j) => `<button class="chip ${j === i ? 'on' : ''}" type="button" role="tab" aria-selected="${j === i}" data-g="${j}"><bdi>${esc(x.model)}</bdi></button>`).join('')}</div>` : '';
+  const rows = g.variants.map((v, j) => {
+    const l = variantLabel(v);
+    return `<button class="vopt" type="button" data-v="${j}">
+      <img src="${esc(v.image || '')}" alt="" loading="lazy" referrerpolicy="no-referrer">
+      <span><span class="vn"><bdi>${esc(g.model)}</bdi> ${l.size} ${l.reg}</span>${l.rest ? `<span class="vs">${esc(l.rest)}</span>` : ''}</span>
+      <span class="vp">از ${mil(v.price)}<small>${fa(v.shops, 0)} فروشگاه</small></span></button>`;
+  }).join('');
+  $('variantBody').innerHTML = `${tabs}<div class="vlist">${rows}</div><p class="vfoot">${VARIANTS_FROM === 'torob' ? 'همین حالا در ترب پیدا شد. قیمت‌ها کمترین قیمت ترب است' : 'ترب الان به جستجو جواب نمی‌دهد؛ این‌ها از آخرین داده‌ای است که از ترب گرفته‌ایم. قیمت‌ها کمترین قیمت نقدی است'}؛ بعد از انتخاب، هزینه‌ی واقعی هر روش خرید را حساب می‌کنیم.</p>`;
+  $('variantBody').querySelectorAll('[data-g]').forEach((b) => b.onclick = () => showVariants(Number(b.dataset.g)));
+  $('variantBody').querySelectorAll('[data-v]').forEach((b) => b.onclick = () => { $('variantDlg').close(); pickVariant(g.variants[Number(b.dataset.v)]); });
+  if (!$('variantDlg').open) $('variantDlg').showModal();
+}
+async function pickVariant(v) {
+  $('askBtn').disabled = true;
+  const keep = LAST_ASK ? LAST_ASK.summary : '';
+  $('askOut').innerHTML = keep + `<div class="muted">${v.in_catalog ? 'در حال حساب کردن…' : 'در حال گرفتن قیمت فروشگاه‌ها از ترب…'}</div>`;
+  try {
+    const r = await fetch('/api/import', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: v.product_id }) });
+    const j = await r.json();
+    if (!r.ok) { $('askOut').innerHTML = keep + `<div class="err">${esc(j.detail || 'نشد. دوباره امتحان کن.')}</div>`; return; }
+    META = await (await fetch('/api/meta')).json();
+    filterIds = [j.product_id];
+    await loadPhones();
+    $('askOut').innerHTML = keep;
+    autoExplain = true;
+    select(j.product_id);
   } finally { $('askBtn').disabled = false; }
 }
 
@@ -899,7 +971,9 @@ async function init() {
   const sdlg = $('sourcesDlg');
   $('sourcesClose').onclick = () => sdlg.close();
   $('howBtn').onclick = () => sdlg.showModal();
-  for (const d of [dlg, sdlg]) d.onclick = (ev) => { if (ev.target === d) d.close(); };  // click on the backdrop
+  const vdlg = $('variantDlg');
+  $('variantClose').onclick = () => vdlg.close();
+  for (const d of [dlg, sdlg, vdlg]) d.onclick = (ev) => { if (ev.target === d) d.close(); };  // click on the backdrop
   renderRate();
   renderSources();
   renderChecks();

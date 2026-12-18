@@ -56,7 +56,7 @@ def load_products() -> dict[str, dict]:
 
 def reload() -> None:
     """Forget cached tables after a product is imported."""
-    for f in (_imported, offer_rows, load_products, load_offers):
+    for f in (_imported, offer_rows, load_products, load_offers, title_checks):
         f.cache_clear()
 
 
@@ -67,7 +67,12 @@ EXCLUDED_STATUSES = ("mismatch", "used")
 def title_checks() -> dict[str, dict]:
     """Result of `python -m qeymat.ai_offline check-titles`; empty if it hasn't been run."""
     path = DATA / "title_checks.json"
-    return json.loads(path.read_text()) if path.exists() else {}
+    checks = json.loads(path.read_text()) if path.exists() else {}
+    products, offers = _imported()
+    if offers:  # products added from Torob on demand get the same rules (no AI: it would slow the page)
+        from .ai_offline import rule_results
+        checks = {**rule_results({p["product_id"]: p for p in products}, offers)[0], **checks}
+    return checks
 
 
 @lru_cache
